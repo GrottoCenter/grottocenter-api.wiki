@@ -17,6 +17,11 @@ git config --global pull.rebase true
 ```
 
 # Workflows
+
+## Just a matter of tree
+
+![Git_usage_for_GC](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Git_usage_for_GC.png)
+
 ## Pull Requests and Code Review
 _[Pull Request](https://help.github.com/articles/about-pull-requests/) and Code Review in GitHub's Shared Repository Model : ([source](http://codeinthehole.com/writing/pull-requests-and-other-good-practices-for-teams-using-github/))_
 
