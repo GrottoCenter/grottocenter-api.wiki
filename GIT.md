@@ -20,7 +20,73 @@ git config --global pull.rebase true
 
 ## Just a matter of tree
 
-![Git_usage_for_GC](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Git_usage_for_GC.png)
+Here the current usecases that explain how we manage ourcodebase with GIT:
+
+* Basic organization
+
+We are working with 2 branches: **master** and **rc**
+**master** contains all tagged production versions
+**rc** contains completed developments to include on the next delivery
+
+Once a new version is ready on **rc**, changes are versed into **master** using pull requests.
+
+![Usecase 1](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase1.svg)
+
+* Start a new development
+
+TODO Description
+
+![Usecase 2](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase2.svg)
+
+* When a development is completed
+
+TODO Description
+
+![Usecase 3](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase3.svg)
+
+* Verse a development on **rc** - CASE 1
+
+TODO Description
+
+![Usecase 4](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase4.svg)
+
+* Verse a development on **rc** - CASE 2
+
+TODO Description
+
+![Usecase 5](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase5.svg)
+
+* Verse a development on **rc** - CASE 3
+
+TODO Description
+
+![Usecase 6](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase6.svg)
+
+* Manage fixes on production
+
+TODO Description
+
+![Usecase 7](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase7.svg)
+
+* Tagging system
+
+TODO Description
+
+![Usecase 8](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase8.svg)
+
+* Revert a development on **rc** or **master**
+
+TODO Description
+
+![Usecase 9](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase9.svg)
+
+* Usage example
+
+TODO Description
+
+![Example](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/example.svg)
+
+
 
 ## Pull Requests and Code Review
 _[Pull Request](https://help.github.com/articles/about-pull-requests/) and Code Review in GitHub's Shared Repository Model : ([source](http://codeinthehole.com/writing/pull-requests-and-other-good-practices-for-teams-using-github/))_
@@ -134,7 +200,11 @@ TODO
 TODO
 
 # FAQ
+
 A visual GIT Reference : http://marklodato.github.io/visual-git-guide/index-en.html
+
+A GIT tutorial: https://www.atlassian.com/git/tutorials/
+
 ## Remove all branches in local that have been deleted on github
 ```bash
 git remote prune origin
