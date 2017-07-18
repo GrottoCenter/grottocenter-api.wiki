@@ -30,7 +30,7 @@ We are working with 2 branches: **master** and **rc**
 
 Once a new version is ready on **rc**, changes are versed into **master** using pull requests.
 
-![Usecase 1](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase2.svg)
+![Usecase 1](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase1.svg)
 
 * Start a new development
 
