@@ -30,63 +30,105 @@ We are working with 2 branches: **master** and **rc**
 
 Once a new version is ready on **rc**, changes are versed into **master** using pull requests.
 
-![Usecase 1](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase1.svg)
+![Usecase 1](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase1.svg)
 
 * Start a new development
 
-TODO Description
+To start a new development, you have to create a new branch from the latest version of **rc** (don't forget to update your local copy of **rc**!)
 
-![Usecase 2](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase2.svg)
+`git branch rc`
+`git pull`
+`git branch <your_new_branch>`
+`git checkout <your_new_branch>`
+
+The name of the branch match the following structure, depending on the kind of development:
+- for a feature: **feature/<identifier of the git issue>_<free title>**
+- for a fix: **fix/<identifier of the git issue>_<free title>**
+
+On your branch, you are free to manipulate commits as you want (resets, interactive rebase with squashing, push using force option) but don't forget to respect the commit message's structure (LINK).
+
+This is also a good habit to regularly rebase your branch with latest developments pushed on **rc** (see Usecase 2).
+
+![Usecase 2](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase2.svg)
+
+* During the development
+
+You should rebase regularly your branch with latest developments pushed on **rc**:
+
+`git rebase rc`
+
+That let you keep the control of the impacts of your developments, detecting sooner any conflits.
+
+![Usecase 3](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase3.svg)
 
 * When a development is completed
 
-TODO Description
+When developments are done, rebase your branch with latest developments pushed on **rc** an perform a complete non-regression test.
 
-![Usecase 3](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase3.svg)
+Once everything is OK, you have to create a pull request using GitHub website or this command:
 
-* Verse a development on **rc** - CASE 1
+git pull-request ??????????
 
-TODO Description
+On Slack space, on channel rc, add some words about that. You may be contacted by the reviewer before pull is accepted. You can also follow the pull-request state checking tags on the GitHub issue.
 
-![Usecase 4](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase4.svg)
+If a pull-request is rejected, the reviewer must precisely explain why on a comment of the GitHub issue.
 
-* Verse a development on **rc** - CASE 2
+![Usecase 4](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase4.svg)
 
-TODO Description
+* Verse a development on **rc**
 
-![Usecase 5](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase5.svg)
+Once a reviewer is OK with a development, he pulls it on **rc** branch.
 
-* Verse a development on **rc** - CASE 3
+There are 2 ways to do this: 
+- **rebase** (for unitary or very simple features)
 
-TODO Description
+![Usecase 5](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase5.svg)
 
-![Usecase 6](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase6.svg)
+- **merge** (for everything else)
+
+![Usecase 6](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase6.svg)
+
+As an advice, always try to limit the number of commits on a branch (that can be done with squashing).
+
+And more important, as much as possible, try to limit the number of modified files on a branch. If a development concerns a big amount of files, may be the task should be splitted onto smaller ones.
 
 * Manage fixes on production
 
-TODO Description
+To fix a bug on production, the development can be committed directly on **master** branch.
 
-![Usecase 7](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase7.svg)
+Each commit on **master** must be cherry-picked on **rc**.
+
+![Usecase 7](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase7.svg)
 
 * Tagging system
 
-TODO Description
+When a set of code is pulled on **master**, application can be delivered on production. Latest commit is tagged with a new version number.
 
-![Usecase 8](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase8.svg)
+This is ratter the same mechanism for release candidates. On **rc**, when a significant set of code is available, a complete test must be performed.
+If tests passed to green, a tag is added to indicate a possible release candidate.
+
+![Usecase 8](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase8.svg)
 
 * Revert a development on **rc** or **master**
 
-TODO Description
+Revert a commit is done directly on the concerned branch (**master** or **rc**) using the following command:
+
+`git revert <ID of the commit to revert>`
 
 ![Usecase 9](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase9.svg)
 
 * Usage example
 
-TODO Description
+Here is a example of a more complex branch structure.
 
-![Example](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/example.svg)
+![Example](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Example.svg)
 
-
+(1) TODO
+(2)
+(3)
+(4)
+(5)
+...   
 
 ## Pull Requests and Code Review
 _[Pull Request](https://help.github.com/articles/about-pull-requests/) and Code Review in GitHub's Shared Repository Model : ([source](http://codeinthehole.com/writing/pull-requests-and-other-good-practices-for-teams-using-github/))_
