@@ -30,15 +30,18 @@ We are working with 2 branches: **master** and **rc**
 
 Once a new version is ready on **rc**, changes are versed into **master** using pull requests.
 
-![Usecase 1](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase1.svg)
+![Usecase 1](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase2.svg)
 
 * Start a new development
 
 To start a new development, you have to create a new branch from the latest version of **rc** (don't forget to update your local copy of **rc**!)
 
 `git branch rc`
+
 `git pull`
+
 `git branch <your_new_branch>`
+
 `git checkout <your_new_branch>`
 
 The name of the branch match the following structure, depending on the kind of development:
@@ -49,7 +52,7 @@ On your branch, you are free to manipulate commits as you want (resets, interact
 
 This is also a good habit to regularly rebase your branch with latest developments pushed on **rc** (see Usecase 2).
 
-![Usecase 2](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase2.svg)
+![Usecase 2](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase2.svg)
 
 * During the development
 
@@ -59,7 +62,7 @@ You should rebase regularly your branch with latest developments pushed on **rc*
 
 That let you keep the control of the impacts of your developments, detecting sooner any conflits.
 
-![Usecase 3](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase3.svg)
+![Usecase 3](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase3.svg)
 
 * When a development is completed
 
@@ -67,13 +70,13 @@ When developments are done, rebase your branch with latest developments pushed o
 
 Once everything is OK, you have to create a pull request using GitHub website or this command:
 
-git pull-request ??????????
+`git pull-request ??????????`
 
 On Slack space, on channel rc, add some words about that. You may be contacted by the reviewer before pull is accepted. You can also follow the pull-request state checking tags on the GitHub issue.
 
 If a pull-request is rejected, the reviewer must precisely explain why on a comment of the GitHub issue.
 
-![Usecase 4](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase4.svg)
+![Usecase 4](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase4.svg)
 
 * Verse a development on **rc**
 
@@ -82,11 +85,11 @@ Once a reviewer is OK with a development, he pulls it on **rc** branch.
 There are 2 ways to do this: 
 - **rebase** (for unitary or very simple features)
 
-![Usecase 5](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase5.svg)
+![Usecase 5](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase5.svg)
 
 - **merge** (for everything else)
 
-![Usecase 6](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase6.svg)
+![Usecase 6](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase6.svg)
 
 As an advice, always try to limit the number of commits on a branch (that can be done with squashing).
 
@@ -98,7 +101,7 @@ To fix a bug on production, the development can be committed directly on **maste
 
 Each commit on **master** must be cherry-picked on **rc**.
 
-![Usecase 7](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase7.svg)
+![Usecase 7](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase7.svg)
 
 * Tagging system
 
@@ -107,7 +110,7 @@ When a set of code is pulled on **master**, application can be delivered on prod
 This is ratter the same mechanism for release candidates. On **rc**, when a significant set of code is available, a complete test must be performed.
 If tests passed to green, a tag is added to indicate a possible release candidate.
 
-![Usecase 8](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Usecase8.svg)
+![Usecase 8](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase8.svg)
 
 * Revert a development on **rc** or **master**
 
@@ -115,13 +118,13 @@ Revert a commit is done directly on the concerned branch (**master** or **rc**) 
 
 `git revert <ID of the commit to revert>`
 
-![Usecase 9](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/usecase9.svg)
+![Usecase 9](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/usecase9.svg)
 
 * Usage example
 
 Here is a example of a more complex branch structure.
 
-![Example](https://raw.githubusercontent.com/wiki/GrottoCenter/Grottocenter3/images/Example.svg)
+![Example](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Example.svg)
 
 (1) TODO
 (2)
