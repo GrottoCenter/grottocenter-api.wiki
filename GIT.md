@@ -23,7 +23,7 @@ git config --global pull.rebase true
 
 The basic workflow is creating a new branch, making pull requests from this new branch to master, and after your changes are accepted, merging them into master and deleting this temporary branch.
 
-Notice that production fixes have they own workflow.
+Notice that production fixes have their own workflow.
 
 The section below will detail some of the most usual usecases you will encounter.
 
@@ -37,7 +37,7 @@ We are working with 2 branches: **master** and **rc**.
 
 * **master** contains all tagged production versions.
 
-* **rc** contains completed developments to include on the next delivery.
+* **rc** contains completed developments to include in the next delivery.
 
 Once a new version is ready on **rc**, changes are versed into **master** using pull requests.
 
@@ -55,7 +55,7 @@ The name of the branch match the following structure, depending on the kind of d
 * for a feature: ``**feature/<identifier of the git issue>_<free title>**``
 * for a fix: ``**fix/<identifier of the git issue>_<free title>**``
 
-* **Create a new branch :** Say the new branch is called `feature/1_newdev`.
+_**Steps are :**_
 
 * **Update rc with latest changes.**
 
@@ -64,20 +64,19 @@ master> git checkout rc
 rc> git pull
 ```
 
-* **Create the new branch.**
+* **Create the new branch (say the new branch is called `feature/1_newdev`).**
 
 ```bash
-rc> git pull
 rc> git checkout -b feature/1_newdev`
 ```
 
 * **Make your changes.**
 
-* **Commit your changes.**
+* **Commit your changes (say you have only one changed file).**
 
 ```bash
-feature/1_newdev> git add .
-feature/1_newdev> git commit
+feature/1_newdev> git add my/changed/file
+feature/1_newdev> git commit -m "formatted comment"
 ...
 ```
 
@@ -103,20 +102,16 @@ You should rebase regularly your branch with latest developments pushed on **rc*
 feature/1_newdev> git rebase rc
 ```
 
-That let you keep the control of the impacts of your developments, detecting sooner any conflits.
+That let you keep the control of the impacts of your developments, detecting sooner any conflicts.
 
-Keep in mind that on your branch, you are free to manipulate commits as you want (resets, interactive rebase with squashing, push using force option).
+Keep in mind that on your branch, you are free to manipulate commits as you want (resets, interactive rebase with squashing, push using force option if nobody works with you on this branch).
 
-This is also a good habit to regularly rebase your branch with latest developments pushed on **rc** (see Usecase 2).
 
 * **Clean up your local commits.**
 ```bash
-feature/1_newdev> git rebase -i rc
+feature/1_newdev> git rebase -i HEAD~nbOfCommitsBack
 ```
-
-> Move your branch in front of master and allow you to cleanup your commits.
->
-> Indeed, you may have done multiple commits that you can merge together into 1 or a smaller number of commit(s) with nice message(s).
+> You may have done multiple commits that you can merge together into 1 or a smaller number of commit(s) with nice message(s).
 >
 > For more info about the `interactive rebase` read this : https://help.github.com/articles/interactive-rebase
 
@@ -145,7 +140,7 @@ Once everything is OK, you have to create a pull request using GitHub website.
 
 On Slack space, on channel rc, add some words about that. You may be contacted by the reviewer before pull is accepted. You can also follow the pull-request state checking tags on the GitHub issue.
 
-If a pull-request is rejected, the reviewer must precisely explain why on a comment of the GitHub issue.
+If a pull-request is rejected, the reviewer must precisely explain why in a comment of the GitHub issue.
 
 * **(optional) I am asked to revise my changes**
 
@@ -154,7 +149,7 @@ If you are asked to revise your changes, go ahead editing your branch and pushin
 # make your changes...
 feature/1_newdev> git add ...
 feature/1_newdev> git commit
-feature/1_newdev> git push
+feature/1_newdev> git push origin feature/1_newdev
 ```
 
 Using Slack, tell the reviewer that you just push new changes!
