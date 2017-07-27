@@ -18,159 +18,153 @@ git config --global pull.rebase true
 
 # Workflows
 
-## Pull Requests and Code Review
-_[Pull Request](https://help.github.com/articles/about-pull-requests/) and Code Review in GitHub's Shared Repository Model : ([source](http://codeinthehole.com/writing/pull-requests-and-other-good-practices-for-teams-using-github/))_
 
-> This is the recommended workflow if the fix is not urgent and can wait for a code review
+## Git usage on Grottocenter
 
 The basic workflow is creating a new branch, making pull requests from this new branch to master, and after your changes are accepted, merging them into master and deleting this temporary branch.
 
-* **Create a new branch :** Say the new branch is called `feature`.
+Notice that production fixes have they own workflow.
+
+The section below will detail some of the most usual usecases you will encounter.
+
+
+
+### Basic organization
+
+![Usecase 1](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase1.svg)
+
+We are working with 2 branches: **master** and **rc**.
+
+* **master** contains all tagged production versions.
+
+* **rc** contains completed developments to include on the next delivery.
+
+Once a new version is ready on **rc**, changes are versed into **master** using pull requests.
+
+
+
+### Start a new development
+
+![Usecase 2](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase2.svg)
+
+To start a new development, you have to create a new branch from the latest version of **rc** (don't forget to update your local copy of **rc**!)
+
+> This is the recommended workflow if the fix is not urgent and can wait for a code review
+
+The name of the branch match the following structure, depending on the kind of development:
+* for a feature: ``**feature/<identifier of the git issue>_<free title>**``
+* for a fix: ``**fix/<identifier of the git issue>_<free title>**``
+
+* **Create a new branch :** Say the new branch is called `feature/1_newdev`.
+
+* **Update rc with latest changes.**
+
 ```bash
-master> git checkout -b feature`
+master> git checkout rc
+rc> git pull
 ```
-* **Make your changes.**
-* **Commit your changes.**
+
+* **Create the new branch.**
+
 ```bash
-feature> git add .
-feature> git commit
+rc> git pull
+rc> git checkout -b feature/1_newdev`
+```
+
+* **Make your changes.**
+
+* **Commit your changes.**
+
+```bash
+feature/1_newdev> git add .
+feature/1_newdev> git commit
 ...
 ```
+
 > You can commit multiple times. It does not quite matter, because these commits can later be squash together or messages can be reworded if needed.
+
+> Don't forget to respect the commit message's structure (described below on this document).
+
+* **Push your changes on remote repository.**
+
+```bash
+feature/1_newdev> git push origin feature/1_newdev
+```
+
+
+
+### During the development
+
+![Usecase 3](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase3.svg)
+
+You should rebase regularly your branch with latest developments pushed on **rc**:
+
+```bash
+feature/1_newdev> git rebase rc
+```
+
+That let you keep the control of the impacts of your developments, detecting sooner any conflits.
+
+Keep in mind that on your branch, you are free to manipulate commits as you want (resets, interactive rebase with squashing, push using force option).
+
+This is also a good habit to regularly rebase your branch with latest developments pushed on **rc** (see Usecase 2).
 
 * **Clean up your local commits.**
 ```bash
-feature> git rebase -i master
+feature/1_newdev> git rebase -i rc
 ```
+
 > Move your branch in front of master and allow you to cleanup your commits.
 >
 > Indeed, you may have done multiple commits that you can merge together into 1 or a smaller number of commit(s) with nice message(s).
 >
 > For more info about the `interactive rebase` read this : https://help.github.com/articles/interactive-rebase
 
-* **Push your changes.**
+
+
+
+### When a development is completed
+
+![Usecase 4](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase4.svg)
+
+When developments are done, rebase your branch with latest developments pushed on **rc** an perform a complete non-regression test:
+
 ```bash
-feature> git push origin feature
+feature/1_newdev> git rebase rc
 ```
+
+Once everything is OK, you have to create a pull request using GitHub website.
+
 * **Go to the project's GitHub page, and issue a pull request.**
 
->Make sure you pick `master` as the base branch, and `feature` as the head branch. The `Pull Request` button should be clearly visible on the home page of the project on `Github`.
+>Make sure you pick **rc** as the base branch, and **feature/1_newdev** as the head branch. The `Pull Request` button should be clearly visible on the home page of the project on `Github`.
 
 * **Wait for your changes to be reviewed.**
 
 > When pull request is reviewed, DO NOT use the green `Merge pull request` button. The Pull request will be automatically closed when you delete the branch.
+
+On Slack space, on channel rc, add some words about that. You may be contacted by the reviewer before pull is accepted. You can also follow the pull-request state checking tags on the GitHub issue.
+
+If a pull-request is rejected, the reviewer must precisely explain why on a comment of the GitHub issue.
 
 * **(optional) I am asked to revise my changes**
 
 If you are asked to revise your changes, go ahead editing your branch and pushing your new changes.
 ```bash
 # make your changes...
-feature> git add ...
-feature> git commit
-feature> git push
+feature/1_newdev> git add ...
+feature/1_newdev> git commit
+feature/1_newdev> git push
 ```
-Tell the reviewer that you just push new changes!
+
+Using Slack, tell the reviewer that you just push new changes!
 
 > GitHub will automatically update the pull request to contain your new changes, so you do not need to issue another pull request.
 > When you commit your new changes, you should not use `git commit –amend` because your old commit is already pushed.
 
-* **Update Master with latest changes.**
-```bash
-feature> git checkout master
-master> git pull
-master> git checkout feature
-```
-* **Clean up your history.**
-```bash
-feature> git rebase master
-```
-OR (if you did 1 or multiple refactoring commits that need to be merge together to reduce the number of commits)
-```bash
-feature> git rebase -i master
-```
-> This command rebases your changes on top of master, so that the later merge to the master branch can be fast-forwarded.
 
-* **Merge your branch into `master`.**
-```bash
-feature> git rebase master (you should have done it just before but make sure that you did it!)
-feature> git checkout master
-master> git pull # check that nobody changed origin/master during the rebase.
-master> git merge feature
-```
-* **Push your changes to the master branch**
-```bash
-master> git push
-```
-> You may need to git pull –rebase and resolve some conflicts if your local master branch is older than the remote one.
 
-* **Delete the branch you created :** Now that you have pushed your changes to master, you can remove the branch you created.
-```bash
-# First, delete it from your local repo
-master> git branch -D feature
-# Second, push the deletion to the remote repo
-master> git push origin :feature
-```
-
-## GC usecases
-
-Here the current usecases that explain how we manage our codebase with GIT.
-
-* Basic organization
-
-We are working with 2 branches: **master** and **rc**.
-
-**master** contains all tagged production versions.
-
-**rc** contains completed developments to include on the next delivery.
-
-Once a new version is ready on **rc**, changes are versed into **master** using pull requests.
-
-![Usecase 1](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase1.svg)
-
-* Start a new development
-
-To start a new development, you have to create a new branch from the latest version of **rc** (don't forget to update your local copy of **rc**!)
-
-```git branch rc
-git pull
-git branch <your_new_branch>
-git checkout <your_new_branch>
-```
-
-The name of the branch match the following structure, depending on the kind of development:
-- for a feature: ``**feature/<identifier of the git issue>_<free title>**``
-- for a fix: ``**fix/<identifier of the git issue>_<free title>**``
-
-On your branch, you are free to manipulate commits as you want (resets, interactive rebase with squashing, push using force option) but don't forget to respect the commit message's structure (see below).
-
-This is also a good habit to regularly rebase your branch with latest developments pushed on **rc** (see Usecase 2).
-
-![Usecase 2](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase2.svg)
-
-* During the development
-
-You should rebase regularly your branch with latest developments pushed on **rc**:
-
-```git rebase rc
-```
-
-That let you keep the control of the impacts of your developments, detecting sooner any conflits.
-
-![Usecase 3](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase3.svg)
-
-* When a development is completed
-
-When developments are done, rebase your branch with latest developments pushed on **rc** an perform a complete non-regression test.
-
-Once everything is OK, you have to create a pull request using GitHub website.
-
-On Slack space, on channel rc, add some words about that. You may be contacted by the reviewer before pull is accepted. You can also follow the pull-request state checking tags on the GitHub issue.
-
-If a pull-request is rejected, the reviewer must precisely explain why on a comment of the GitHub issue.
-
-![Usecase 4](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase4.svg)
-
-* Verse a development on **rc**
+### Verse a development on **rc**
 
 Once a reviewer is OK with a development, he pulls it on **rc** branch.
 
@@ -183,19 +177,36 @@ There are 2 ways to do this:
 
 ![Usecase 6](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase6.svg)
 
-As an advice, always try to limit the number of commits on a branch (that can be done with squashing).
+> As far as possible, try to limit the number of modified files on a branch. If a development concerns a big amount of files, may be the task should be splitted onto smaller ones.
 
-And more important, as much as possible, try to limit the number of modified files on a branch. If a development concerns a big amount of files, may be the task should be splitted onto smaller ones.
 
-* Manage fixes on production
 
-To fix a bug on production, the development can be committed directly on **master** branch.
+### Delete a development branch
 
-Each commit on **master** must be cherry-picked on **rc**.
+Now that you have pushed your changes to **rc**, you have to remove the branch you created.
+
+```bash
+# First, delete it from your local repo
+rc> git branch -D feature/1_newdev
+# Second, push the deletion to the remote repo
+rc> git push origin feature/1_newdev
+```
+
+
+
+### Manage fixes on production
 
 ![Usecase 7](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase7.svg)
 
-* Tagging system
+To fix a bug on production, the development can be committed directly on **master** branch.
+
+Each commit on **master** must also be cherry-picked on **rc**, as **rc** must always be up to date from **master**.
+
+
+
+### Tagging system
+
+![Usecase 8](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase8.svg)
 
 When a set of code is pulled on **master**, application can be delivered on production. Latest commit is tagged with a new version number.
 
@@ -203,16 +214,26 @@ This is ratter the same mechanism for release candidates. On **rc**, when a sign
 
 If tests passed to green, a tag is added to indicate a possible release candidate.
 
-![Usecase 8](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase8.svg)
 
-* Revert a development on **rc** or **master**
+
+### Revert a development on **rc** or **master**
+
+![Usecase 9](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase9.svg)
 
 Revert a commit is done directly on the concerned branch (**master** or **rc**) using the following command:
 
-```git revert <ID of the commit to revert>
+```bash
+git revert <ID of the commit to revert>
 ```
 
-![Usecase 9](https://rawgit.com/wiki/GrottoCenter/Grottocenter3/images/Usecase9.svg)
+### Useful GIT commands
+
+## Remove all branches in local that have been deleted on github
+
+```bash
+git remote prune origin
+```
+
 
 ## Commit message syntax
 
@@ -230,11 +251,11 @@ TODO
 
 # FAQ
 
+
+# To learn more on the web
+
 A visual GIT Reference : http://marklodato.github.io/visual-git-guide/index-en.html
 
 A GIT tutorial: https://www.atlassian.com/git/tutorials/
 
-## Remove all branches in local that have been deleted on github
-```bash
-git remote prune origin
-```
+_[Pull Request](https://help.github.com/articles/about-pull-requests/) and Code Review in GitHub's Shared Repository Model : ([source](http://codeinthehole.com/writing/pull-requests-and-other-good-practices-for-teams-using-github/))_
