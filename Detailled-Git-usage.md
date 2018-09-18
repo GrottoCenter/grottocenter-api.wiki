@@ -1,25 +1,6 @@
-# GIT Configuration
-Make sure that your local installation of GIT is setup correctly : 
-```bash
-git config --global user.name "my-github-username"
-git config --global user.email "my@email.com"
-git config --global help.autocorrect -1
-git config --global color.ui auto
-git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
-git config --global diff.mnemonicprefix true
-git config --global rerere.enabled true
-git config --global push.default upstream
-git config --global rebase.autosquash true
-git config --global rebase.autostash true
-git config --global core.autocrlf false
-git config --local core.autocrlf false
-git config --global pull.rebase true
-```
+# Detailled Git usage
 
-# Workflows
-
-
-## Git usage on Grottocenter
+## Workflow
 
 The basic workflow is creating a new branch, making pull requests from this new branch to master, and after your changes are accepted, merging them into master and deleting this temporary branch.
 
@@ -27,7 +8,7 @@ Notice that production fixes have their own workflow.
 
 The section below will detail some of the most usual usecases you will encounter.
 
-
+## Workflow
 
 ### Basic organization
 
@@ -40,8 +21,6 @@ We are working with 2 branches: **master** and **rc**.
 * **rc** contains completed developments to include in the next delivery.
 
 Once a new version is ready on **rc**, changes are versed into **master** using pull requests.
-
-
 
 ### Start a new development
 
