@@ -1,5 +1,3 @@
-# Development guide
-
 ## Git configuration
 
 Make sure that your local installation of GIT is setup correctly: 
