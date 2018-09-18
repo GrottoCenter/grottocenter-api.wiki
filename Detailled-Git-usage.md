@@ -1,5 +1,3 @@
-# Detailled Git usage
-
 ## Workflow
 
 The basic workflow is creating a new branch, making pull requests from this new branch to master, and after your changes are accepted, merging them into master and deleting this temporary branch.
