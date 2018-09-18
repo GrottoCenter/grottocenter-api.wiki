@@ -33,7 +33,7 @@ In most cases, change the "Merge pull request" to "Rebase and merge" using the a
 
 ## Git usage
 
-For more information about Git usage on this prohject, read [dtailled Git sage](https://github.com/GrottoCenter/Grottocenter3/wiki/Detailled-Git-usage)
+For more information about Git usage on this prohject, read the [detailled Git usage](https://github.com/GrottoCenter/Grottocenter3/wiki/Detailled-Git-usage)
 
 ## IDE configuration
 
