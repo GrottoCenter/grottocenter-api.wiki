@@ -35,8 +35,14 @@ There are the Grottocenter data on which the search is being performed with thei
 - descriptions.titles
 - descriptions.bodies :arrow_double_down: **0.5**
 
-### CAVES (t_cave)
+### MASSIFS (t_massif)
 - name :arrow_double_up: **3**
+
+**t_entry through *j_massif_cave* table**
+- entries.names :arrow_double_up: **3**
+- entries.cities :arrow_double_up: **2**
+- entries.counties
+- entries.countries
 
 ### GROTTOS (t_grotto) with t_caver nickname.
 - name :arrow_double_up: **3**
