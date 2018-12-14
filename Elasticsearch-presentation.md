@@ -45,7 +45,7 @@ There are the Grottocenter data on which the search is being performed with thei
 - riggings.obstacles
 
 *t_location through **t_location** table*
-- locations.bodies
+- locations.bodies :arrow_double_down: **0.5**
 
 ### MASSIFS (t_massif)
 - name :arrow_double_up: **3**
