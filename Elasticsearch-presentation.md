@@ -39,6 +39,14 @@ There are the Grottocenter data on which the search is being performed with thei
 *t_cave through **j_cave_entry** table*
 - caves.names
 
+*t_rigging through **j_entry_rigging** table*
+- riggings.titles
+- riggings.observations
+- riggings.obstacles
+
+*t_location through **t_location** table*
+- locations.bodies
+
 ### MASSIFS (t_massif)
 - name :arrow_double_up: **3**
 
