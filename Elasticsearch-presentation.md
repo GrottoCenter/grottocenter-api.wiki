@@ -23,6 +23,11 @@ The data are totally re-indexed **every monday at 3:00 AM**. Otherwise, Sails up
 
 To improve the quality of the search results, we added *boosts* to some properties of the database. Refer to the [boost documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-boost.html) for more information.
 
+The general rules about boosts are: 
+- name x 3
+- city x 2
+- description / body (long texts) x 0.5
+
 ## Synthesis
 There are the Grottocenter data on which the search is being performed with their respective boost (if none, boost = 1): 
 ### ENTRIES (t_entry)
@@ -46,6 +51,9 @@ There are the Grottocenter data on which the search is being performed with thei
 
 *t_location through **t_location** table*
 - locations.bodies :arrow_double_down: **0.5**
+
+*t_bibliography through **t_bibliography** table*
+- bibliographies.bodies :arrow_double_down: **0.5**
 
 ### MASSIFS (t_massif)
 - name :arrow_double_up: **3**
