@@ -30,6 +30,7 @@ There are the Grottocenter data on which the search is being performed with thei
 - city :arrow_double_up: **2**
 - county
 - country
+- region
 
 **t_description through *j_entry_description* table**
 - descriptions.titles
@@ -43,6 +44,7 @@ There are the Grottocenter data on which the search is being performed with thei
 - entries.cities :arrow_double_up: **2**
 - entries.counties
 - entries.countries
+- entries.regions
 
 ### GROTTOS (t_grotto) with t_caver nickname.
 - name :arrow_double_up: **3**
