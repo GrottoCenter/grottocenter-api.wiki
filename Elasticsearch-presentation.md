@@ -25,7 +25,7 @@ To improve the quality of the search results, we added *boosts* to some properti
 
 The general rules about boosts are: 
 - name :arrow_double_up: **3**
-- city :arrow_double_up: **12**
+- city :arrow_double_up: **2**
 - description / body (long texts) :arrow_double_down: **0.5**
 
 ## Synthesis
