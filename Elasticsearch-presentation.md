@@ -32,14 +32,17 @@ There are the Grottocenter data on which the search is being performed with thei
 - country
 - region
 
-**t_description through *j_entry_description* table**
+*t_description through **j_entry_description** table*
 - descriptions.titles
 - descriptions.bodies :arrow_double_down: **0.5**
+
+*t_cave through **j_cave_entry** table*
+- caves.names
 
 ### MASSIFS (t_massif)
 - name :arrow_double_up: **3**
 
-**t_entry through *j_massif_cave* table**
+*t_entry through **j_massif_cave** table*
 - entries.names :arrow_double_up: **3**
 - entries.cities :arrow_double_up: **2**
 - entries.counties
@@ -53,5 +56,5 @@ There are the Grottocenter data on which the search is being performed with thei
 - country
 - custom_message
 
-**t_cavers through *j_grotto_caver* table**
+*t_cavers through **j_grotto_caver** table*
 - members.nicknames
