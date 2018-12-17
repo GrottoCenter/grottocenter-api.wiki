@@ -38,32 +38,25 @@ There are the Grottocenter data on which the search is being performed with thei
 - region
 
 *t_description through **j_entry_description** table*
-- descriptions.titles
-- descriptions.bodies :arrow_double_down: **0.5**
+- description (title, body) :arrow_double_down: **0.5**
 
 *t_cave through **j_cave_entry** table*
-- caves.names
+- caves (name)
 
 *t_rigging through **j_entry_rigging** table*
-- riggings.titles
-- riggings.observations
-- riggings.obstacles
+- riggings (title, observation, obstacle)
 
 *t_location through **t_location** table*
-- locations.bodies :arrow_double_down: **0.5**
+- location (body) :arrow_double_down: **0.5**
 
 *t_bibliography through **t_bibliography** table*
-- bibliographies.bodies :arrow_double_down: **0.5**
+- bibliographies (body) :arrow_double_down: **0.5**
 
 ### MASSIFS (t_massif)
 - name :arrow_double_up: **3**
 
 *t_entry through **j_massif_cave** table*
-- entries.names :arrow_double_up: **3**
-- entries.cities :arrow_double_up: **2**
-- entries.counties
-- entries.countries
-- entries.regions
+- entries(name, city, county, country, region)
 
 ### GROTTOS (t_grotto) with t_caver nickname.
 - name :arrow_double_up: **3**
@@ -73,4 +66,4 @@ There are the Grottocenter data on which the search is being performed with thei
 - custom_message
 
 *t_cavers through **j_grotto_caver** table*
-- members.nicknames
+- members (name)
