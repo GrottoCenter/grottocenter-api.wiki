@@ -10,7 +10,7 @@ Once launched, Elasticsearch listens to the 9200 port for RESTful requests to cr
 
 # Logstash <img align="left" src="https://www.elastic.co/fr/assets/blt946bc636d34a70eb/icon-logstash-bb.svg" width="50" height="50" />
 Logstash is used to create and populate the indexes used by Elasticsearch. It takes an **input**, **filters** it and **output** it (to Elasticsearch or somewhere else if needed). 
-In Grottocenter, Logstash if executed via the following command using the **logstash.conf** file at the root of the repository to populate the running instance of Elasticsearch:
+In Grottocenter, Logstash is executed via the following command using the **logstash.conf** file at the root of the repository to populate the running instance of Elasticsearch:
 
 `sudo /usr/share/logstash/bin/logstash -f logstash.conf`
 
