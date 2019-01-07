@@ -2,7 +2,7 @@
 
 # Introduction
 
-Grottocenter uses the [Elastic tools suite](https://www.elastic.co/fr/) to perform quick searches over the database. More precisely, we use [Elasticsearch](https://www.elastic.co/products/elasticsearch) and [Logstash](https://www.elastic.co/products/logstash). You need to install both software on your machine to use them. Currently, the installation process is made automatically inside the Docker containers. 
+Grottocenter uses the [Elastic tools suite](https://www.elastic.co/fr/) to perform **quick** and **advanced** searches over the database. More precisely, it uses [Elasticsearch](https://www.elastic.co/products/elasticsearch) and [Logstash](https://www.elastic.co/products/logstash). Currently, the installation process of these softwares is made automatically inside the Docker containers. 
 
 # Elasticsearch <img align="left" src="https://www.elastic.co/fr/assets/blt9a26f88bfbd20eb5/icon-elasticsearch-bb.svg" width="50" height="50" />
 
