@@ -17,11 +17,11 @@ In Grottocenter, Logstash is executed via the following command using the **logs
 
 # Usage
 ## Indexed data
-The data are totally re-indexed **every monday at 3:00 AM**. Otherwise, Sails updates the indexes using the [npm package elasticsearch](https://www.npmjs.com/package/elasticsearch) via the ControllerService function *treatAndConvert()*.
+If activated in **logstash.conf** file, the data is totally re-indexed **every monday at 3:00 AM** (this feature is currently deactivated). Otherwise, Sails updates the indexes using the [npm package elasticsearch](https://www.npmjs.com/package/elasticsearch) via the ControllerService function *treatAndConvert()*.
 
 ## Boosted data (= weight)
 
-To improve the quality of the search results, we added *boosts* to some properties of the database. Refer to the [boost documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-boost.html) for more information.
+To improve the quality of the search results (**quick search** only !), we added *boosts* to some properties of the database. Refer to the [boost documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-boost.html) for more information.
 
 The general rules about boosts are: 
 - name :arrow_double_up: **3**
@@ -37,25 +37,27 @@ There are the Grottocenter data on which the search is being performed with thei
 - country
 - region
 
-*t_description through **j_entry_description** table*
+*t_description* through **j_entry_description** table
 - description (title, body) :arrow_double_down: **0.5**
 
-*t_cave through **j_cave_entry** table*
+*t_cave* through **j_cave_entry** table
 - caves (name)
+- cave length (length)
+- cave depth (depth)
 
-*t_rigging through **j_entry_rigging** table*
+*t_rigging* through **j_entry_rigging** table
 - riggings (title, observation, obstacle)
 
-*t_location through **t_location** table*
+*t_location* through **t_location** table
 - location (body) :arrow_double_down: **0.5**
 
-*t_bibliography through **t_bibliography** table*
+*t_bibliography* through **t_bibliography** table
 - bibliographies (body) :arrow_double_down: **0.5**
 
 ### MASSIFS (t_massif)
 - name :arrow_double_up: **3**
 
-*t_entry through **j_massif_cave** table*
+*t_entry* through **j_massif_cave** table
 - entries(name, city, county, country, region)
 
 ### GROTTOS (t_grotto) with t_caver nickname.
@@ -65,5 +67,5 @@ There are the Grottocenter data on which the search is being performed with thei
 - country
 - custom_message
 
-*t_cavers through **j_grotto_caver** table*
+*t_cavers* through **j_grotto_caver** table
 - members (name)
