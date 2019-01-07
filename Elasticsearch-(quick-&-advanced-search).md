@@ -28,7 +28,7 @@ Keywords to perform the search on.
 
 * *complete* - bool (default = true)
 
-Does the query need to send every information about the results ? If set to false, returns only the id and the name of the result. 
+Does the query need to send every information about the results ? If set to false, returns only the id and the name of each result.
 
 ### Boosted data (= weight)
 To improve the quality of the search results (**quick search** only !), *boosts* are added to some properties of the database. Refer to the [boost documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-boost.html) for more information.
