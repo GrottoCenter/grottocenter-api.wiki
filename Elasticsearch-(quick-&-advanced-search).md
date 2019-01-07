@@ -28,9 +28,9 @@ The general rules about boosts are:
 - city :arrow_double_up: **2**
 - description / body (long texts) :arrow_double_down: **0.5**
 
-## Synthesis
-There are the Grottocenter data on which the search is being performed with their respective boost (if none, boost = 1): 
-### ENTRIES (t_entry)
+# Synthesis
+There are the Grottocenter data on which the search is being performed with their respective boost in **quick search** (if none, boost = 1): 
+## ENTRIES (t_entry)
 - name :arrow_double_up: **3**
 - city :arrow_double_up: **2**
 - county
@@ -54,13 +54,13 @@ There are the Grottocenter data on which the search is being performed with thei
 *t_bibliography* through **t_bibliography** table
 - bibliographies (body) :arrow_double_down: **0.5**
 
-### MASSIFS (t_massif)
+## MASSIFS (t_massif)
 - name :arrow_double_up: **3**
 
 *t_entry* through **j_massif_cave** table
 - entries(name, city, county, country, region)
 
-### GROTTOS (t_grotto) with t_caver nickname.
+## GROTTOS (t_grotto) with t_caver nickname.
 - name :arrow_double_up: **3**
 - city :arrow_double_up: **2**
 - county
