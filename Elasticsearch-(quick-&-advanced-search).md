@@ -16,17 +16,33 @@ In Grottocenter, Logstash is executed via the following command using the **logs
 
 
 # Usage
-## Indexed data
-If activated in **logstash.conf** file, the data is totally re-indexed **every monday at 3:00 AM** (this feature is currently deactivated). Otherwise, Sails updates the indexes using the [npm package elasticsearch](https://www.npmjs.com/package/elasticsearch) via the ControllerService function *treatAndConvert()*.
 
-## Boosted data (= weight)
+## Quick search
+**ROUTE** `/api/v1/search`
 
-To improve the quality of the search results (**quick search** only !), we added *boosts* to some properties of the database. Refer to the [boost documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-boost.html) for more information.
+**PARAMS**
+
+* *query* - string required
+
+Keywords to perform the search on.
+
+* *complete* - bool (default = true)
+
+Does the query need to send every information about the results ? If set to false, returns only the id and the name of the result. 
+
+### Boosted data (= weight)
+To improve the quality of the search results (**quick search** only !), *boosts* are added to some properties of the database. Refer to the [boost documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-boost.html) for more information.
 
 The general rules about boosts are: 
 - name :arrow_double_up: **3**
 - city :arrow_double_up: **2**
 - description / body (long texts) :arrow_double_down: **0.5**
+
+## Advanced search
+ROUTE: `/api/v1/advancedSearch`
+
+## Indexed data
+If activated in **logstash.conf** file, the data is totally re-indexed **every monday at 3:00 AM** (this feature is currently deactivated). Otherwise, Sails updates the indexes using the [npm package elasticsearch](https://www.npmjs.com/package/elasticsearch) via the ControllerService function *treatAndConvert()*.
 
 # Synthesis
 There are the Grottocenter data on which the search is being performed with their respective boost in **quick search** (if none, boost = 1): 
