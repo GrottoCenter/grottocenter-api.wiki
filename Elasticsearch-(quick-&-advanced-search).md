@@ -18,6 +18,8 @@ In Grottocenter, Logstash is executed via the following command using the **logs
 # Usage
 
 ## Quick search
+Returns the 10 first results matching the keywords provided.
+
 **ROUTE** `/api/v1/search`
 
 **PARAMS**
