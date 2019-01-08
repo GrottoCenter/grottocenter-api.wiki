@@ -43,6 +43,12 @@ The general rules about boosts are:
 ## Advanced search
 ROUTE: `/api/v1/advancedSearch`
 
+**PARAMS (TODO)**
+
+* *param1name* - string required
+
+Param1 description 
+
 ## Indexed data
 If activated in **logstash.conf** file, the data is totally re-indexed **every monday at 3:00 AM** (this feature is currently deactivated). Otherwise, Sails updates the indexes using the [npm package elasticsearch](https://www.npmjs.com/package/elasticsearch) via the ControllerService function *treatAndConvert()*.
 
