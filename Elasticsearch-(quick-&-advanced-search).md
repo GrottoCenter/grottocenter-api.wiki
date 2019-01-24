@@ -63,7 +63,7 @@ This parameter must be a **range property** indexed by Elasticsearch. The resour
 
 * *paramZ-max* - number
 
-This parameter must be a **range property** indexed by Elasticsearch. The resource range property must be **inferio** to this value.
+This parameter must be a **range property** indexed by Elasticsearch. The resource range property must be **inferior** to this value.
 
 ## Indexed data
 The data is totally re-indexed **every monday at 3:00 AM** using Logstash. Otherwise, Sails updates the indexes using the [npm package elasticsearch](https://www.npmjs.com/package/elasticsearch) via the ControllerService function *treatAndConvert()*. 
