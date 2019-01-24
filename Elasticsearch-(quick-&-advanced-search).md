@@ -116,7 +116,7 @@ There are the Grottocenter data on which the search is being performed with thei
 *t_entry* through **j_massif_cave** table
 - entries(name, city, county, country, region)
 
-## GROTTOS (t_grotto) with t_caver nickname.
+## GROTTOS (t_grotto)
 - name :arrow_double_up: **3**
 - city :arrow_double_up: **2**
 - county
@@ -124,4 +124,4 @@ There are the Grottocenter data on which the search is being performed with thei
 - custom_message
 
 *t_cavers* through **j_grotto_caver** table
-- members (name)
+- cavers names
