@@ -28,7 +28,7 @@ Returns the 10 first results matching the keywords provided.
 
 Keywords to perform the search on.
 
-* *complete* - bool (default = true)
+* *complete* - bool (default = false)
 
 Does the query need to send every information about the results ? If set to false, returns only the id and the name of each result.
 
@@ -45,9 +45,13 @@ ROUTE: `/api/v1/advancedSearch`
 
 **PARAMS (TODO)**
 
-* *param1name* - string required
+* *resourceType* - string (one of: 'entries', 'grottos', 'massifs') required
 
-Param1 description 
+The type of resource on which the search if performed. 
+
+* *complete* - bool (default = true)
+
+Does the query need to send every information about the results ? If set to false, returns only the id and the name of each result.
 
 ## Indexed data
 If activated in **logstash.conf** file, the data is totally re-indexed **every monday at 3:00 AM** (this feature is currently deactivated). Otherwise, Sails updates the indexes using the [npm package elasticsearch](https://www.npmjs.com/package/elasticsearch) via the ControllerService function *treatAndConvert()*.
