@@ -43,7 +43,7 @@ The general rules about boosts are:
 ## Advanced search
 ROUTE: `/api/v1/advancedSearch`
 
-**PARAMS (TODO)**
+**PARAMS**
 
 * *resourceType* - string (one of: 'entries', 'grottos', 'massifs') required
 
@@ -55,7 +55,7 @@ Does the query need to send every information about the results ? If set to fals
 
 * *paramX* - string / bool
 
-This parameter must be a property indexed by Elasticsearch. The resource property must be **equal** to this value. 
+This parameter must be a **property** indexed by Elasticsearch. The resource property must be **equal** to this value. 
 
 * *paramY-min* - number
 
@@ -64,6 +64,18 @@ This parameter must be a **range property** indexed by Elasticsearch. The resour
 * *paramZ-max* - number
 
 This parameter must be a **range property** indexed by Elasticsearch. The resource range property must be **inferior** to this value.
+
+### Example
+```
+{
+    resourceType: grottos
+    complete: true
+    number of cavers-min: 2
+    number of cavers-max: 10
+    city: "Montpellier"
+}
+```
+This request will return the groups based on Montpellier with 2 to 10 members.
 
 ## Indexed data
 The data is totally re-indexed **every monday at 3:00 AM** using Logstash. Otherwise, Sails updates the indexes using the [npm package elasticsearch](https://www.npmjs.com/package/elasticsearch) via the ControllerService function *treatAndConvert()*. 
