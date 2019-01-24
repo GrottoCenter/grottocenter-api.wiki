@@ -54,7 +54,9 @@ The type of resource on which the search if performed.
 Does the query need to send every information about the results ? If set to false, returns only the id and the name of each result.
 
 ## Indexed data
-If activated in **logstash.conf** file, the data is totally re-indexed **every monday at 3:00 AM** (this feature is currently deactivated). Otherwise, Sails updates the indexes using the [npm package elasticsearch](https://www.npmjs.com/package/elasticsearch) via the ControllerService function *treatAndConvert()*.
+The data is totally re-indexed **every monday at 3:00 AM** using Logstash. Otherwise, Sails updates the indexes using the [npm package elasticsearch](https://www.npmjs.com/package/elasticsearch) via the ControllerService function *treatAndConvert()*. 
+
+Note 01/2019: the update feature has not been tested currently (no update / delete functions currently). 
 
 # Appendices
 
