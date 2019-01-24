@@ -53,10 +53,22 @@ The type of resource on which the search if performed.
 
 Does the query need to send every information about the results ? If set to false, returns only the id and the name of each result.
 
+* *paramX* - string / bool
+
+This parameter must be a property indexed by Elasticsearch. The resource property must be **equal** to this value. 
+
+* *paramY-min* - number
+
+This parameter must be a **range property** indexed by Elasticsearch. The resource range property must be **superior** to this value.
+
+* *paramZ-max* - number
+
+This parameter must be a **range property** indexed by Elasticsearch. The resource range property must be **inferio** to this value.
+
 ## Indexed data
 The data is totally re-indexed **every monday at 3:00 AM** using Logstash. Otherwise, Sails updates the indexes using the [npm package elasticsearch](https://www.npmjs.com/package/elasticsearch) via the ControllerService function *treatAndConvert()*. 
 
-*01/2019 note*: the update feature has not been tested currently (no update / delete functions currently). 
+*01/2019 note: the update feature has not been tested (no update / delete functions currently).* 
 
 # Appendices
 
