@@ -56,7 +56,7 @@ Does the query need to send every information about the results ? If set to fals
 ## Indexed data
 The data is totally re-indexed **every monday at 3:00 AM** using Logstash. Otherwise, Sails updates the indexes using the [npm package elasticsearch](https://www.npmjs.com/package/elasticsearch) via the ControllerService function *treatAndConvert()*. 
 
-Note 01/2019: the update feature has not been tested currently (no update / delete functions currently). 
+*01/2019 note*: the update feature has not been tested currently (no update / delete functions currently). 
 
 # Appendices
 
