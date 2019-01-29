@@ -82,6 +82,12 @@ The data is totally re-indexed **every monday at 3:00 AM** using Logstash. Other
 
 *01/2019 note: the update feature has not been tested (no update / delete functions currently).* 
 
+# PostGreSQL Migration
+
+In order to use a PostGreSQL database, it will be necessary to change some things in the Elasticsearch features. First, in the **logstash.conf**, the **jdbc_driver_library** and **jdbc_driver_class** attributes must be switched from MySQL to PostGreSQL. 
+
+Also, the **statements** (= SQL requests) have to be modified and tested, accordingly to the new database schema. Also, the GROUP_CONCAT clause doesn't exist in PostGreSQL: its equivalent is [*array_agg* or *array_to_string*](https://stackoverflow.com/questions/2560946/postgresql-group-concat-equivalent).
+
 # Appendices
 
 ## Detailed boosts
