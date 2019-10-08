@@ -88,10 +88,11 @@ sudo npm install
 ### Run the app locally
 
 ```bash  
-./localDeploy.sh
+./deployDev.sh
 ```
-
 Go to [http://localhost:1337/] : homepage
+
+By using deployDev.sh, you will obtain a database filled with few information. If you want to insert a full Grottocenter SQL dump (provided by Wikicaves for example), move your .sql file in the /sql folder, with the appropriate date (example: a SQL dump from the 14/10/2018 should be renamed *20181014_whatever_name_you_want.sql*).
 
 ### Update source code
 
@@ -103,7 +104,7 @@ git pull
 ### Update packages
 
 ```bash  
-sudo npm update
+npm update
 ```
 
 ## Mac
