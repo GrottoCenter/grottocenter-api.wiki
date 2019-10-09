@@ -53,7 +53,7 @@ ROUTE: `/api/v1/advancedSearch`
 
 **PARAMS**
 
-* *resourceType* - string (one of: 'entries', 'grottos', 'massifs') required
+* *resourceType* - string (one of: 'entries', 'grottos', 'massifs', 'bbs') required
 
 The type of resource on which the search if performed. 
 
