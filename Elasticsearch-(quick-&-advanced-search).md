@@ -131,3 +131,10 @@ There are the Grottocenter data on which the search is being performed with thei
 
 *t_cavers* through **j_grotto_caver** table
 - cavers names
+
+## BBS (t_bbs)
+- ArticleTitle :arrow_double_up: **3**
+- cauthorsfull
+- abstract :arrow_double_down: **0.5**
+- ref_
+- ArticleYear
