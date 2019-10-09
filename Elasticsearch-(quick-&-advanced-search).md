@@ -24,13 +24,21 @@ Returns the 10 first results matching the keywords provided.
 
 **PARAMS**
 
-* *query* - string required
+* **query** - string required
 
 Keywords to perform the search on.
 
-* *complete* - bool (default = false)
+* **complete** - bool (*default = false*)
 
 Does the query need to send every information about the results ? If set to false, returns only the id and the name of each result.
+
+* **from** - number (*default = 0*)
+
+Starting result number from which the results are retrieved.
+
+* **size** - number (*default = 10*)
+
+Number of results to return
 
 ### Boosted data (= weight)
 To improve the quality of the search results (**quick search** only !), *boosts* are added to some properties of the database. Refer to the [boost documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-boost.html) for more information.
