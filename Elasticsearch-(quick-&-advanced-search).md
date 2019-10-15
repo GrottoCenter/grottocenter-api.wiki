@@ -41,7 +41,8 @@ Starting result number from which the results are retrieved.
 Number of results to return
 
 ### Boosted data (= weight)
-To improve the quality of the search results (**quick search** only !), *boosts* are added to some properties of the database. Refer to the [boost documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-boost.html) for more information.
+To improve the quality of the search results (**quick search** only !), *boosts* are added to some properties of the database. The boost values are defined in **ElasticsearchService.js** file.
+Refer to the [boost documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-boost.html) for more information.
 
 The general rules about boosts are: 
 - name :arrow_double_up: **3**
@@ -99,7 +100,9 @@ Also, the **statements** (= SQL requests) have to be modified and tested, accord
 # Appendices
 
 ## Detailed boosts
-There are the Grottocenter data on which the search is being performed with their respective boost in **quick search** (if none, boost = 1): 
+
+In **quick search only**, some data fields are boosted (if none, boost = 1): 
+
 ## ENTRIES (t_entry)
 - name :arrow_double_up: **3**
 - city :arrow_double_up: **2**
