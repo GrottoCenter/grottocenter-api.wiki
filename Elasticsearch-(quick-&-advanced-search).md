@@ -111,7 +111,7 @@ In **quick search only**, some data fields are boosted (if none, boost = 1):
 - region
 
 *t_description* through **j_entry_description** table
-- description (title, body) :arrow_double_down: **0.5**
+- descriptions (title, body) :arrow_double_down: **0.5**
 
 *t_cave* through **j_cave_entry** table
 - caves (name)
@@ -144,7 +144,7 @@ In **quick search only**, some data fields are boosted (if none, boost = 1):
 - cavers names
 
 ## BBS (t_bbs)
-- bbs title :arrow_double_up: **3**
+- bbs title :arrow_double_up: **2**
 - bbs authors
 - bbs abstract :arrow_double_down: **0.5**
 - bbs refNumerique
