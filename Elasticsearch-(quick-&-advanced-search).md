@@ -45,7 +45,7 @@ To improve the quality of the search results (**quick search** only !), *boosts*
 Refer to the [boost documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-boost.html) for more information.
 
 The general rules about boosts are: 
-- name :arrow_double_up: **3**
+- name :arrow_double_up: **5**
 - city :arrow_double_up: **2**
 - description / body (long texts) :arrow_double_down: **0.5**
 
@@ -104,7 +104,7 @@ Also, the **statements** (= SQL requests) have to be modified and tested, accord
 In **quick search only**, some data fields are boosted (if none, boost = 1): 
 
 ## ENTRIES (t_entry)
-- name :arrow_double_up: **3**
+- name :arrow_double_up: **5**
 - city :arrow_double_up: **2**
 - county
 - country
@@ -128,13 +128,13 @@ In **quick search only**, some data fields are boosted (if none, boost = 1):
 - bibliographies (body) :arrow_double_down: **0.5**
 
 ## MASSIFS (t_massif)
-- name :arrow_double_up: **3**
+- name :arrow_double_up: **5**
 
 *t_entry* through **j_massif_cave** table
 - entries(name, city, county, country, region)
 
 ## GROTTOS (t_grotto)
-- name :arrow_double_up: **3**
+- name :arrow_double_up: **5**
 - city :arrow_double_up: **2**
 - county
 - country
