@@ -144,8 +144,9 @@ In **quick search only**, some data fields are boosted (if none, boost = 1):
 - cavers names
 
 ## BBS (t_bbs)
-- ArticleTitle :arrow_double_up: **3**
-- cauthorsfull
-- abstract :arrow_double_down: **0.5**
-- ref_
-- ArticleYear
+- bbs title :arrow_double_up: **3**
+- bbs authors
+- bbs abstract :arrow_double_down: **0.5**
+- bbs refNumerique
+- bbs ref
+- bbs country
