@@ -150,3 +150,5 @@ In **quick search only**, some data fields are boosted (if none, boost = 1):
 - bbs refNumerique
 - bbs ref
 - bbs country
+- bbs theme
+- bbs subtheme
