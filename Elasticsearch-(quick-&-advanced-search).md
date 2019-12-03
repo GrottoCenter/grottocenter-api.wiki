@@ -144,7 +144,7 @@ In **quick search only**, some data fields are boosted (if none, boost = 1):
 - cavers names
 
 ## BBS (t_bbs)
-- bbs title :arrow_double_up: **2**
+- bbs title :arrow_double_up: **2.8**
 - bbs authors
 - bbs abstract :arrow_double_down: **0.5**
 - bbs refNumerique
