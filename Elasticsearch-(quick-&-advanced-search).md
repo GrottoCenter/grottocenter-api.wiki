@@ -4,7 +4,7 @@
 
 Grottocenter uses the [Elastic tools suite](https://www.elastic.co/fr/) to perform **quick** and **advanced** searches over the database. More precisely, it uses [Elasticsearch](https://www.elastic.co/products/elasticsearch) and [Logstash](https://www.elastic.co/products/logstash). Currently, the installation process of these softwares is made automatically inside the Docker containers. 
 
-# Elasticsearch <img align="left" src="https://www.elastic.co/fr/assets/blt9a26f88bfbd20eb5/icon-elasticsearch-bb.svg" width="50" height="50" />
+# Elasticsearch <img align="left" src="https://humancoders-formations.s3.amazonaws.com/uploads/course/logo/38/formation-elasticsearch.png" width="40" height="40" />
 
 Once launched, Elasticsearch listens to the 9200 port for RESTful requests to create index, populate them, search data etc. For example, if you hit [http://localhost:9200/_all/_search?q=cave](http://localhost:9200/_all/_search?q=cave) with your browser (GET request), Elasticsearch will search the word "cave" through all its indexes and return a JSON result matching this word.
 
