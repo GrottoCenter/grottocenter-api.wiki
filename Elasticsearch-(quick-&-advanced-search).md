@@ -1,4 +1,4 @@
-<img src="https://www.elastic.co/fr/assets/blt244a845f141977c3/elastic-logo.svg" width="200" height="100"/>
+<img src="https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt6ae3d6980b5fd629/5bbca1d1af3a954c36f95ed3/logo-elastic.svg" width="200" height="100"/>
 
 # Introduction
 
@@ -8,7 +8,7 @@ Grottocenter uses the [Elastic tools suite](https://www.elastic.co/fr/) to perfo
 
 Once launched, Elasticsearch listens to the 9200 port for RESTful requests to create index, populate them, search data etc. For example, if you hit [http://localhost:9200/_all/_search?q=cave](http://localhost:9200/_all/_search?q=cave) with your browser (GET request), Elasticsearch will search the word "cave" through all its indexes and return a JSON result matching this word.
 
-# Logstash <img align="left" src="https://www.elastic.co/fr/assets/blt946bc636d34a70eb/icon-logstash-bb.svg" width="50" height="50" />
+# Logstash <img align="left" src="https://cdn.worldvectorlogo.com/logos/elastic-logstash.svg" width="50" height="50" />
 Logstash is used to create and populate the indexes used by Elasticsearch. It takes an **input**, **filters** it and **outputs** it (to Elasticsearch or somewhere else if needed). 
 In Grottocenter, Logstash is executed via the following command using the **logstash.conf** file at the root of the repository to populate the running instance of Elasticsearch:
 
