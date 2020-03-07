@@ -3,6 +3,8 @@
 Pour signaler les problèmes sur la V2 ou faire des proposition pour la V3
 https://github.com/GrottoCenter/GrottoCenter
 
+La charte Graphique de la V3 est accessible en cliquant sur [ce lien](https://drive.google.com/file/d/1-La9UNdscrgZBrXQAgxeoud9g1dox9ga/view?usp=sharing)
+
 Pour travailler sur les spécifications ou sur la maquette de la V3.0 (identification indispensable)
 https://github.com/GrottoCenter/Grottocenter-V3.0
 
