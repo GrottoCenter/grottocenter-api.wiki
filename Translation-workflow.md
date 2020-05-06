@@ -49,7 +49,7 @@ This way, your expression can be used with any cities and distance :confetti_bal
 ## How do I use Transifex in the application?
 
 On the React project, we use [React-intl](https://formatjs.io/docs/react-intl) to handle the translation.
-We can use it directly using the `useIntl` hook
+We can use the `useIntl` hook
 
 ```js
 import { useIntl } from 'react-intl';
@@ -60,7 +60,7 @@ const { formatMessage } = useIntl()
 </P
 ```
 
-Or using the custom component `Translate`
+Or the custom component `Translate`
 
 ```js
 import Translate from 'components/common/Translate';
