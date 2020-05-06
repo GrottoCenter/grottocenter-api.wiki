@@ -48,16 +48,23 @@ This way, your expression can be used with any cities and distance :confetti_bal
 
 ## How do I use Transifex in the application?
 
-Grottocenter's React application has a custom helper to make translation really easy.
+On the React project, we use [React-intl](https://formatjs.io/docs/react-intl) to handle the translation.
+We can use it directly using the `useIntl` hook
 
-Import the **Translate** component on top of your file: 
+```js
+import { useIntl } from 'react-intl';
+...
+const { formatMessage } = useIntl()
+<p>
+ {formatMessage({ id: 'this is a text that needs to be translated.})}
+</P
+```
+
+Or using the custom component `Translate`
 
 ```js
 import Translate from 'components/common/Translate';
-```
-
-Surround your translatable expression with it:
-```js
+...
 <h1>
     <Translate>My Title</Translate>
 </h1>
@@ -66,17 +73,3 @@ Surround your translatable expression with it:
     <Translate>This is a text that needs to be translated.</Translate>
 </p>
 ```
-
-### Placeholders
-
-To use placeholders, follow this syntax:
-
-```js
-<Translate id="The distance between {0} and {1} is {2} km."
-values={{
-    0: city1,
-    1: city2,
-    2: distance
-}}/>
-```
-With **city1**, **city2** and **distance** being some Component props for example.
