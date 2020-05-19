@@ -22,18 +22,7 @@ The translations are pulled by the developers and put online from time to time. 
 
 # Developers
 
-## Local Transifex configuration
-
-Once you are registered to Grottocenter's Transifex (see [Pre-requisites section](#pre-requisites)), create a **.transifexrc** file in your Grottocenter3's code folder with your credentials like this: 
-
-```json
-{   
-  "user":"my_username_on_Transifex",
-  "pass":"my_password_very_secret_on_Transifex"
-}
-```
-
-:warning: **TODO:** maybe we should find something that not rely on a plain text password in a file...  :thinking: 
+First, you need to bee registered to Grottocenter's Transifex (see [Pre-requisites section](#pre-requisites)).
 
 ## Add a translatable expression to Transifex
 
@@ -47,7 +36,7 @@ Once you are done go back to [Grottocenter's Transifex Ressources](https://www.t
 
 ## Update your local translations
 
-Simply run `grunt transifex` in your local Grottocenter's repository.
+Simply run `grunt transifex` in your local Grottocenter's repository. You will be asked to enter your Transifex credentials. They will be stored locally in a _.transifexrc_ file.
 
 ### Placeholders
 
