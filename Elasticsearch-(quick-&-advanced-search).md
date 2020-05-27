@@ -32,6 +32,10 @@ Keywords to perform the search on.
 
 Does the query need to send every information about the results ? If set to false, returns only the id and the name of each result.
 
+* **resourceType** - string (one of: 'entries', 'grottos', 'massifs', 'bbs') (*default = search on all indexes*)
+
+The type of resource on which the search if performed. 
+
 * **from** - number (*default = 0*)
 
 Starting result number from which the results are retrieved.
@@ -54,23 +58,23 @@ ROUTE: `/api/v1/advancedSearch`
 
 **PARAMS**
 
-* *resourceType* - string (one of: 'entries', 'grottos', 'massifs', 'bbs') required
+* **resourceType** - string (one of: 'entries', 'grottos', 'massifs', 'bbs') required
 
 The type of resource on which the search if performed. 
 
-* *complete* - bool (default = true)
+* **complete** - bool (default = true)
 
 Does the query need to send every information about the results ? If set to false, returns only the id and the name of each result.
 
-* *paramX* - string / bool
+* **paramX** - string / bool
 
 This parameter must be a **property** indexed by Elasticsearch. The resource property must be **equal** to this value. 
 
-* *paramY-min* - number
+* **paramY-min** - number
 
 This parameter must be a **range property** indexed by Elasticsearch. The resource range property must be **superior** to this value.
 
-* *paramZ-max* - number
+* **paramZ-max** - number
 
 This parameter must be a **range property** indexed by Elasticsearch. The resource range property must be **inferior** to this value.
 
