@@ -37,7 +37,7 @@ For more information about Git usage on this project, read the [detailled Git us
 
 ## IDE configuration
 
-Atom Editor is used for developments
+### Atom (for example)
 
 Following Atom modules should be installed :
 
@@ -59,3 +59,20 @@ apm install linter-lesshint
 ```
 
 For atom-beautify, on settings, activate "Beautify on save" for JS, JSX, HTML and CSS
+
+## Front-end (React) development
+
+### Folder structure
+
+- **actions** ➡️ Redux actions
+- **components/admin** ➡️ admin panel
+- **components/appli** ➡️ ???
+- **components/common** ➡️ small, basic, reusable
+- **components/homepage** ➡️ homepage only
+
+- **containers** ➡️ ⚠️ **deprecated** (use React hook instead of High-Order-Component)
+- **features** ➡️ component fully usable, wrapping some graphical components and adding some logic to them (via Hook or Redux for example)
+- **helpers**
+- **hooks** ➡️ custom Grottocenter's hooks
+- **pages** ➡️ complex component displayed as a page in Grottocenter (i.e. the main purpose of an url, taking all the space on the screen)
+- **reducers** ➡️ Redux reducers
