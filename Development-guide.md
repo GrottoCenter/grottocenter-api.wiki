@@ -69,7 +69,7 @@ For atom-beautify, on settings, activate "Beautify on save" for JS, JSX, HTML an
 - **components/appli** ➡️ ???
 - **components/common** ➡️ small, basic, reusable
 - **components/homepage** ➡️ homepage only
-
+- **conf** ➡️ configuration files
 - **containers** ➡️ ⚠️ **deprecated** (use React hook instead of High-Order-Component)
 - **features** ➡️ component fully usable, wrapping some graphical components and adding some logic to them (via Hook or Redux for example)
 - **helpers**
