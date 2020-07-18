@@ -66,7 +66,7 @@ For atom-beautify, on settings, activate "Beautify on save" for JS, JSX, HTML an
 
 - **actions** ➡️ Redux actions
 - **components/admin** ➡️ admin panel
-- **components/appli** ➡️ ???
+- **components/appli** ➡️ 
 - **components/common** ➡️ small, basic, reusable
 - **components/homepage** ➡️ homepage only
 - **conf** ➡️ configuration files
