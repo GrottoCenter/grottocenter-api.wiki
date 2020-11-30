@@ -90,9 +90,11 @@ sudo npm install
 ```bash  
 ./deployDev.sh
 ```
-Go to [http://localhost:1337/] : homepage
+Go to [http://localhost:1337/](http://localhost:1337/), you should see the Grottocenter's homepage.
 
-By using deployDev.sh, you will obtain a database filled with few information. If you want to insert a full Grottocenter SQL dump (provided by Wikicaves for example), move your .sql file in the /sql folder, with the appropriate date (example: a SQL dump from the 14/10/2018 should be renamed *20181014_whatever_name_you_want.sql*).
+~By using deployDev.sh, you will obtain a database filled with few information. If you want to insert a full Grottocenter SQL dump (provided by Wikicaves for example), move your .sql file in the /sql folder, with the appropriate date (example: a SQL dump from the 14/10/2018 should be renamed *20181014_whatever_name_you_want.sql*).~
+
+:warning: Currently, running `deployDev.sh` with the current project /sql folder will create an empty database. Ask us the dump currently used in development and production!
 
 ### Update source code
 
