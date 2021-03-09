@@ -18,22 +18,18 @@ git config --local core.autocrlf false
 git config --global pull.rebase true
 ```
 
-## Quick overview on process
-
-- All features commit must be done on a specific local branch. (Only urgent bug fix should be done directly on `master`)
+## Useful Git commands
 
 - `git rebase -i` need to be used to group multiple "work in progress" commits into a single commit.
 
-- When the feature is ready you need to create a `pull request` on Github (https://github.com/GrottoCenter/Grottocenter3/pulls) : Let base: master and compare: the branch
+- `git remote prune origin` to remove all branches in local that have been deleted on github
 
-- After the code review (which can include follow-up commits), the branch can be merged on master with button "Merge pull request"
+- When the feature is ready you need to create a `pull request` on Github (https://github.com/GrottoCenter/Grottocenter3/pulls) : Let base: develop and compare: the branch
+
+- After the code review (which can include follow-up commits), the branch can be merged on develop with button "Merge pull request"
 In most cases, change the "Merge pull request" to "Rebase and merge" using the arrow on the right of the green button
 
 - Don't forget to remove the remote branch after the merge
-
-## Git usage
-
-For more information about Git usage on this project, read the [detailled Git usage](https://github.com/GrottoCenter/Grottocenter3/wiki/Detailled-Git-usage)
 
 ## IDE configuration
 
