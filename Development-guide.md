@@ -56,6 +56,21 @@ apm install linter-lesshint
 
 For atom-beautify, on settings, activate "Beautify on save" for JS, JSX, HTML and CSS
 
+
+## Back-end (Sails) development
+
+### Adding a new route
+
+When you need to write a new REST API route:
+
+1. Add the route to `config/routes.js`.
+2. Add the referring method to `api/v1/xxxxController.js`. 
+3. Add the actual method to `api/xxxxController.js`. Eventually, use the CheckRightService.
+4. Add the appropriate policy / policies to `config/policies.js`.
+5. If your method use the **CheckRightService**, check if the rights on your local database AND production database are correctly set.
+6. Add your new route to `apiV1.yaml` (you can use https://editor.swagger.io/ to edit it properly).
+7. Test, test and test your route, with correct data, with missing data, with invalid data etc.
+
 ## Front-end (React) development
 
 ### Folder structure
