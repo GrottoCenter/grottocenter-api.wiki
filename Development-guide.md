@@ -69,9 +69,9 @@ When you need to write a new REST API route:
 4. Add the appropriate policy / policies to `config/policies.js`.
 5. If your method use the **CheckRightService**, check if the rights on your local database AND production database are correctly set. ✳️
 6. Add your new route to `apiV1.yaml` (you can use https://editor.swagger.io/ to edit it properly).
-7. Test, test and test your route, with correct data, with missing data, with invalid data etc.
+7. Test, test and test your route, with correct data, with missing data, with invalid data etc. Add your test data to the `sql/mock_data.sql` file.
 
-✳️ The rights management will be detailed in an another wiki page (coming soon...)
+✳️ The rights management is detailed in the [Grottocenter's right management](https://github.com/GrottoCenter/Grottocenter3/wiki/Rights-Management).
 
 ## Front-end (React) development
 
