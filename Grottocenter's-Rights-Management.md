@@ -1,5 +1,3 @@
-## Grottocenter's right management
-
 ### Database
 
 The table **t_right** lists all the rights of Grottocenter, using the folowing pattern: **Resource - action**. 
