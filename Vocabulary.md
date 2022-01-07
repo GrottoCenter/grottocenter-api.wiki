@@ -1,6 +1,6 @@
 # :fr: French version
 
-(english version [below](english_version))
+:gb: English version [below](#english-version)
 
 ## Introduction
 
