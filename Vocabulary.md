@@ -24,6 +24,8 @@ Très simple: un `grotto` EST une `organization`. On a juste changé le terme ut
 ## Entrance / Entry 
 `Entrance` est utilisé pour désigner l'entrée d'une cavité. `Entry` était une erreur de traduction du mot français "entrée".
 
+:arrow_right:  **Toujours** utilisé le terme `entrance` lors des nouveaux développements.
+
 ***
 
 # :gb: English version
@@ -42,7 +44,6 @@ The starting point, in Grottocenter, is the cave. But a cave can be a network to
 An entrance is a point from which a cavity is accessible from the outside, its a interface with the air.
 
 ## Grotto / Organization
-
 Very simple: a grotto IS an organization. We just changed the term used. An organization can refer to many entities in Grottocenter: a caving club, a publisher, a bookshop, a university etc.
 Grotto is always used in some parts of the code because of the database schema (`t_grotto` table). 
 
@@ -50,3 +51,5 @@ Grotto is always used in some parts of the code because of the database schema (
 
 ## Entrance / Entry 
 Entrance is now used to mean "the entrance of a cave". Entry was a bad translation of the french word "entrée", which can be translated by entry and entrance (depending on the context).
+
+:arrow_right: **Always** use "entrance" when developing new features.
