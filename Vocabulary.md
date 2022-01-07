@@ -1,5 +1,7 @@
 # :fr: French version
 
+(english version [below](english_version))
+
 ## Introduction
 
 Grottocenter, en tant que base de données open source et gratuite de spéléologie, a un vocabulaire bien spécifique. Ce vocabulaire est  principalement inspiré de celui de la spéléologie mais avec quelques spécificités. Regardons-ça !
@@ -20,6 +22,8 @@ Très simple: un `grotto` EST une `organization`. On a juste changé le terme ut
 
 ## Entrance / Entry 
 `Entrance` est utilisé pour désigner l'entrée d'une cavité. `Entry` était une erreur de traduction du mot français "entrée".
+
+***
 
 # :gb: English version
 
