@@ -101,7 +101,7 @@ Also, the **statements** (= SQL requests) have to be modified and tested, accord
 
 # Appendices
 
-## Detailed boosts
+## Detailed boosts (07/01/2022 => outdated, todo: update with latest indexed data)
 
 In **quick search only**, some data fields are boosted (if none, boost = 1): 
 
@@ -145,12 +145,11 @@ In **quick search only**, some data fields are boosted (if none, boost = 1):
 *t_cavers* through **j_grotto_caver** table
 - cavers names
 
-## BBS (t_bbs)
-- bbs title :arrow_double_up: **2.8**
-- bbs authors
-- bbs abstract :arrow_double_down: **0.5**
-- bbs refNumerique
-- bbs ref
-- bbs country
-- bbs theme
-- bbs subtheme
+## DOCUMENTS (t_document)
+- title :arrow_double_up: **2.8**
+- authors
+- abstract :arrow_double_down: **0.5**
+- ref
+- country
+- theme
+- subtheme
