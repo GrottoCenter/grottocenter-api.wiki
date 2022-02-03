@@ -11,7 +11,7 @@ When you need to write a new REST API route:
 5. If your method use the **CheckRightService**, check if the rights on your local database AND production database are correctly set. ✳️
 6. Add your new route to `swaggerV1.yaml` (you can use https://editor.swagger.io/ to edit it properly).
 7. Test, test and test your route, with correct data, with missing data, with invalid data etc. Add your test data to the `sql/mock_data.sql` file.
-8. Write tests in the test folder. Possibly, add mock data in .json fixtures files.
+8. Write tests in the test folder. Possibly, add mock data in .json fixtures files. You can take a look at the existing tests: a lots of typical cases are already covered for some resources (create, delete, find, findall, count...).
 
 ✳️ The rights management is detailed in the [Grottocenter's Rights Management](https://github.com/GrottoCenter/Grottocenter3/wiki/Grottocenter's-Rights-Management).
 
