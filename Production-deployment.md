@@ -9,6 +9,6 @@ https://docs.google.com/document/d/1hRB9sJ6gXm2nrepli0ipBozq4agg36qQaQCSicxkxQk/
 - Deployment of ElasticSearch and Logstash on Lightsail : https://docs.google.com/document/d/1ZarlIOUUWfZvo3jOQ28w8NVA9q9GmK9dIUONhkUw7ZA/edit?usp=sharing
 
 
-### Elasticsearch update (using Logstash)
+### Elasticsearch and Logstash scripts
 
-You can update the indexes of Elasticsearch with the latest data from the database using Logstash. To do so, launch the script **Logstash_Script_To_Populate_Elasticsearch.sh**. This script will run properly only if there is a **logstash.conf** file next to it (use the one at the repo's root).
+On LightSail instance, you will find a folder called `docker-elk/gc_scripts`. It contains various scripts to help you monitor and manage ES and LS instances;
