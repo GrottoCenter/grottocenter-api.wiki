@@ -963,7 +963,7 @@ Cela peut concerner, sans que la liste soit exhaustive, des clubs, fédérations
 === Document(s)
 
 Tous les fichiers qui peuvent être associés à une cavité ou a un ensemble de <<anchor-10001>>
-Actuellement la taille maximum des fichiers est de 10 Mo, les extensions acceptées sont
+Actuellement la taille maximum des fichiers est de 10 Mo, les extensions acceptées sont : ai, au, avi, bmp, csv, cxf, doc, docx, dpt, dxf, eps, epub, gif, gpx, gsm, gz, h++, jpeg, jpg, json, kml, kmz, lox, mp3, mp4, mpeg, ods, odt, pcx, pdf, pl, png, ppt, pptx, rdf, rtf, shp, svg, taz, th, th2, tif, tiff, trk, tro, txt, xcf, xls, xlsx, xml, xvi, xyz, zip
 
 [[anchor-10004]] 
 === Utilisateur(s)
