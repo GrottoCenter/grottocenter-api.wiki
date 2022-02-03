@@ -42,6 +42,6 @@ if (!hasRight) {
 Every time you want to add a feature to the server, be sure to: 
 - Check if the right to perform it is present in your **local** database => if not, add it.
 - Check if the right to perform it is present in the **production** database => if not, add it.
-- Add the right to the `sql/mock_data.sql` file.
-- Add the link between right and groups in **j_group_right** (again: local database, production database and mock_data.sql).
+- Add the right to the `sql/rights.sql` file.
+- Add the link between right and groups in **j_group_right** (again: local database, production database and `/sql/group_rights.sql` file).
 - In your controller, call the **CheckRightService** at the beginning of your feature.
