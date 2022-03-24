@@ -41,7 +41,7 @@ The starting point, in Grottocenter, is the cave. But a cave can be a network to
 - If a cave has only one entrance, it's a cave.
 - If a cave has two or more entrances, it's a network.
 
-An entrance is a point from which a cavity is accessible from the outside, its a interface with the air.
+An entrance is a point from which a cavity is accessible from the outside, its an interface with the air.
 
 ## Grotto / Organization
 Very simple: a grotto IS an organization. We just changed the term used. An organization can refer to many entities in Grottocenter: a caving club, a publisher, a bookshop, a university etc.
