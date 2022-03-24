@@ -8,9 +8,9 @@ Grottocenter, en tant que base de données open source et gratuite de spéléolo
 
 ## Entrances / Caves / Networks
 
-Le point de départ, dans Grottocenter, est la cavité (`cave`). Mais une cavité peut également être un réseau (`network`), c'est-à-dire un ensemble de petites cavités qui sont reliées entre elles. Pour savoir quel terme utiliser, on suit la règle suivante :
-- Si une cavité n'a qu'une entrée (`entrance`), c'est une cavité.
-- Si une cavité a plusieurs entrée, c'est un réseau.
+Pour bien se comprendre
+- Lorsqu'on parle d'une cavité cela correspond en base de donnée à une 'entrance' (le point d'entrée) et à une 'cave' (ce qui est derrière ce point d'entrée). Un objet 'entrance' sans 'cave' ne peut pas exister. Le contraire non plus !
+- Lorsqu'on parle d'un réseau il s'agit en base de données d'une 'cave' qui est associée à plusieurs 'entrance'.
 
 Une entrée (`entrance`) est un point à partir duquel une cavité est accessible depuis l'extérieur. C'est son interface avec "l'air extérieur" en somme.
 
@@ -36,10 +36,9 @@ Grottocenter, as a speleological open source and free database, has a very speci
 
 ## Entrances / Caves / Networks
 
-The starting point, in Grottocenter, is the cave. But a cave can be a network too, which means multiple caves connected to each others. This is deduced thanks to the following rule: 
-
-- If a cave has only one entrance, it's a cave.
-- If a cave has two or more entrances, it's a network.
+To understand each other well
+- When we speak of a cave, this corresponds in the database to an 'entrance' (the entry point) and a 'cave' (what is behind this entry point). An 'entrance' object without 'cave' cannot exist. Not the opposite either!
+- When we talk about a network, it is in the database a 'cave' which is associated with several 'entrance'.
 
 An entrance is a point from which a cavity is accessible from the outside, its an interface with the air.
 
