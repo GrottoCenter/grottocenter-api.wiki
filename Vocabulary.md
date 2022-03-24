@@ -44,7 +44,7 @@ The starting point, in Grottocenter, is the cave. But a cave can be a network to
 An entrance is a point from which a cavity is accessible from the outside, its an interface with the air.
 
 ## Grotto / Organization
-Very simple: a grotto IS an organization. We just changed the term used. An organization can refer to many entities in Grottocenter: a caving club, a publisher, a bookshop, a university etc.
+Very simple: a grotto IS an organization. We just changed the term used. An organization can refer to many entities in Grottocenter: a caving club, a publisher, a bookshop, an university etc.
 Grotto is always used in some parts of the code because of the database schema (`t_grotto` table). 
 
 :arrow_right: **Always** use "organization" when developing new features.
