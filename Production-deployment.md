@@ -11,4 +11,4 @@ https://docs.google.com/document/d/1hRB9sJ6gXm2nrepli0ipBozq4agg36qQaQCSicxkxQk/
 
 ### Elasticsearch and Logstash scripts
 
-On LightSail instance, you will find a folder called `docker-elk/gc_scripts`. It contains various scripts to help you monitor and manage ES and LS instances;
+On LightSail instance, you will find a folder called `docker-elk/gc_scripts`. It contains various scripts to help you monitor and manage ES and LS instances.
