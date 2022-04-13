@@ -25,7 +25,7 @@ Très simple: un `grotto` EST une `organization`. On a juste changé le terme ut
 
 :arrow_right:  **Toujours** utilisé le terme `entrance` lors des nouveaux développements.
 
-## Person
+## Person / Caver
 'Person' est utilisé pour désigner une personne qui existe dans Grottocenter. Il faut distinguer deux catégories de personnes :
 * Les **utilisateurs** qui ont créé un compte a partir d'un email unique dans Grottocenter et d'un mot de passe. Les utilisateurs peuvent créer et éditer le contenu, être déclaré auteur d'un document par les autres utilisateurs ou par eux-même, s'associer à des organisations ou a des cavités
 * les **auteurs** qui ont été créés par des utilisateurs afin de pouvoir les déclarer auteur d'un document alors qu'ils ne faisaient pas encore partie des personnes existantes dans Grottocenter. Les auteurs n'ont pas de mail unique ni de mot de passe ils ne peuvent qu'être associé à un document comme auteur.
