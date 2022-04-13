@@ -26,15 +26,15 @@ Très simple: un `grotto` EST une `organization`. On a juste changé le terme ut
 :arrow_right:  **Toujours** utilisé le terme `entrance` lors des nouveaux développements.
 
 ## Person / Caver
-'Person' est utilisé pour désigner une personne qui existe dans Grottocenter. Il faut distinguer deux catégories de personnes :
-* Les **utilisateurs** qui ont créé un compte a partir d'un email unique dans Grottocenter et d'un mot de passe. Les utilisateurs peuvent créer et éditer le contenu, être déclaré auteur d'un document par les autres utilisateurs ou par eux-même, s'associer à des organisations ou a des cavités
-* les **auteurs** qui ont été créés par des utilisateurs afin de pouvoir les déclarer auteur d'un document alors qu'ils ne faisaient pas encore partie des personnes existantes dans Grottocenter. Les auteurs n'ont pas de mail unique ni de mot de passe ils ne peuvent qu'être associé à un document comme auteur.
+'Person' désigne une personne qui existe dans Grottocenter. Les personnes sont listées dans la table `t_caver`. Il faut distinguer deux catégories de personnes :
+* Les **utilisateurs** qui ont créé un compte a partir d'un email unique dans Grottocenter et d'un mot de passe. Les utilisateurs peuvent créer et éditer le contenu, être déclaré auteur d'un document par les autres utilisateurs ou par eux-même, s'associer à des organisations ou a des cavités.
+* les **auteurs** qui ont été créés par des utilisateurs afin de pouvoir les déclarer auteur d'un document alors qu'ils ne faisaient pas encore partie des personnes existantes dans Grottocenter. Les auteurs ont un mail de la forme `1649883960918@mail.no` et n'ont pas de mot de passe. Ils ne peuvent qu'être associé à un document comme auteur.
 
-Il existe des utilisateurs avec des droits particuliers :
+Une personne peut avoir 0, 1 ou plusieurs rôles. À chaque rôle, on associe différents droits. 
 * Les **administrateurs** ont des droits associés à la gestion de l'application (par exemple gestion des droits des utilisateurs)
-* Les **responsables** ont des droits associés à des responsabilités sur des secteurs géographiques ou sur une organisation (par exemple réception de notifications quand des modifications interviennent sur un secteur géographique déterminé)
-* Les **modérateurs** ont des droits associé à la gestion du contenu du site (par exemple validation des documents qui sont proposés par les utilisateurs)
-
+* Les **modérateurs** ont des droits associés à la gestion du contenu du site (par exemple validation des documents qui sont proposés par les utilisateurs)
+* Les **leaders** ont des droits associés à des responsabilités sur des secteurs géographiques ou sur une organisation (par exemple réception de notifications quand des modifications interviennent sur un secteur géographique déterminé)
+* Les **utilisateurs** ont des droits associés à la création et édition d'entité sur Grottocenter.
 
 # :gb: English version
 
@@ -59,3 +59,14 @@ Grotto is always used in some parts of the code because of the database schema (
 Entrance is now used to mean "the entrance of a cave". Entry was a bad translation of the french word "entrée", which can be translated by entry and entrance (depending on the context).
 
 :arrow_right: **Always** use "entrance" when developing new features.
+
+## Person / Caver
+'Person' means a person that exists in Grottocenter. Persons are listed in the `t_caver` table. There are two categories of persons to be distinguished:
+* The **users** who have created an account using a unique email in Grottocenter and a password. Users can create and edit content, be declared author of a document by other users or by themselves, associate with organizations or cavities.
+* The **authors** that have been created by users in order to declare them author of a document while they were not yet part of the existing people in Grottocenter. Authors have an email in the form `1649883960918@mail.no` and do not have a password. They can only be associated to a document as an author.
+
+A person can have 0, 1 or more roles. Each role has different rights associated with it. 
+* The **administrators** have rights associated with the management of the application (e.g. management of user rights)
+* The **moderators** have rights associated with the management of the site's content (e.g. validation of documents submitted by users)
+* The **leaders** have rights associated with responsibilities for geographic areas or an organization (e.g., receiving notifications when changes occur in a specific geographic area)
+* The **users** have rights associated with the creation and editing of entities on Grottocenter.
