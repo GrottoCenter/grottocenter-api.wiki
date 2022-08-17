@@ -32,8 +32,8 @@ Très simple: un `grotto` EST une `organization`. On a juste changé le terme ut
 
 Une personne peut avoir 0, 1 ou plusieurs rôles (table `t_group`). À chaque rôle, on associe différents droits. 
 * Les **administrateurs** ont des droits associés à la gestion de l'application (par exemple gestion des droits des utilisateurs)
-* Les **modérateurs** ont des droits associés à la gestion du contenu du site (par exemple validation des documents qui sont proposés par les utilisateurs)
-* Les **leaders** ont des droits associés à des responsabilités sur des secteurs géographiques ou sur une organisation (par exemple réception de notifications quand des modifications interviennent sur un secteur géographique déterminé)
+* Les **modérateurs** ont des droits associés à la gestion du contenu du site (par exemple validation des documents qui sont proposés par les utilisateurs).
+* Les **leaders** ont des droits associés à des responsabilités sur des secteurs géographiques ou sur une organisation (par exemple réception de notifications quand des modifications interviennent sur un secteur géographique déterminé).
 * Les **utilisateurs** ont des droits associés à la création et édition d'entité sur Grottocenter.
 
 # :gb: English version
@@ -66,7 +66,7 @@ Entrance is now used to mean "the entrance of a cave". Entry was a bad translati
 * The **authors** that have been created by users in order to declare them author of a document while they were not yet part of the existing people in Grottocenter. Authors have an email in the form `1649883960918@mail.no` and do not have a password. They can only be associated to a document as an author.
 
 A person can have 0, 1 or more roles (`t_group` table). Each role has different rights associated with it. 
-* The **administrators** have rights associated with the management of the application (e.g. management of user rights)
-* The **moderators** have rights associated with the management of the site's content (e.g. validation of documents submitted by users)
-* The **leaders** have rights associated with responsibilities for geographic areas or an organization (e.g., receiving notifications when changes occur in a specific geographic area)
+* The **administrators** have rights associated with the management of the application (e.g. management of user rights).
+* The **moderators** have rights associated with the management of the site's content (e.g. validation of documents submitted by users).
+* The **leaders** have rights associated with responsibilities for geographic areas or an organization (e.g., receiving notifications when changes occur in a specific geographic area).
 * The **users** have rights associated with the creation and editing of entities on Grottocenter.
