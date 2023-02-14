@@ -10,7 +10,7 @@ Fortunately [a page will help you understand everything](https://github.com/Grot
 Tables are prefixed with a t, an h or a j
 
 The t_ tables contain the data. The h_ tables contain the history of changes on the t_ tables.
-The h_ tables are identical to the t_ tables because it is on these tables that the creations / modifications take place. Any modification on the h_ table is then copied to the t_ table by a trigger
+The h_ tables are identical to the t_ tables because it is on these tables that the creations / modifications take place. Any modification on the h_ table is then copied to the t_ table by a trigger. ]A page explains how it works in detail](https://github.com/GrottoCenter/grottocenter-api/wiki/Automated-data-versioning)
 
 ![image](https://user-images.githubusercontent.com/1165144/218799268-398ec541-4e60-4b03-8ea0-8875cce98198.png)
 
