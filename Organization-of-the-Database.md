@@ -1,0 +1,28 @@
+The database has more than 60 tables (in 2023). Here are some explanations to help you understand more quickly how it is organized
+
+# t_ h_ j_ tables
+
+Tables are prefixed with a t, an h or a j
+
+The t_ tables contain the data. The h_ tables contain the history of changes on the t_ tables.
+The h_ tables are identical to the t_ tables because it is on these tables that the creations / modifications take place. Any modification on the h_ table is then copied to the t_ table by a trigger
+
+![image](https://user-images.githubusercontent.com/1165144/218799268-398ec541-4e60-4b03-8ea0-8875cce98198.png)
+
+The j_ tables are junction tables
+
+![image](https://user-images.githubusercontent.com/1165144/218800215-890b0a63-41e5-40ad-bb09-f685cb94a237.png)
+
+The name is pretty clear normally
+
+# Fields present in the tables corresponding to elements modified by contributors
+
+Some fields are present in many tables
+
+![image](https://user-images.githubusercontent.com/1165144/218801226-8397c7f3-0b51-4cf4-8785-b3da9be2edbe.png)
+
+id_author corresponds to the person who created the element and date_inscription to the date of this creation
+id_reviewer and date_reviewed correspond to information related to the last modification. All intermediate interventions are accessible in the corresponding h_ table
+
+In Grottocenter nothing is deleted, we pass the is_deleted field to 1
+Often when an element is deleted it is because it corresponds to a duplicate. We will register the id of the object which is kept in redirect_to
