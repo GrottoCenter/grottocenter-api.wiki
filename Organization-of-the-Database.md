@@ -1,5 +1,10 @@
 The database has more than 60 tables (in 2023). Here are some explanations to help you understand more quickly how it is organized
 
+# names, tables, fields it's a little complicated
+
+Grottocenter is a project that was developed in 2013, in 2021 we changed the organization of the database. The implementation of APIs required the use of a clearer vocabulary for users. There are therefore differences between what is in the Database and what is really used, between the names displayed by the APIs and the names of tables or fields.
+Fortunately [a page will help you understand everything](https://github.com/GrottoCenter/grottocenter-api/wiki/Vocabulary)
+
 # t_ h_ j_ tables
 
 Tables are prefixed with a t, an h or a j
