@@ -31,3 +31,17 @@ id_reviewer and date_reviewed correspond to information related to the last modi
 
 In Grottocenter nothing is deleted, we pass the is_deleted field to 1
 Often when an element is deleted it is because it corresponds to a duplicate. We will register the id of the object which is kept in redirect_to
+
+# FAQ
+
+Here are some answers before you ask the question...
+
+## Why are there coordinates in t_cave and t_entrance?
+
+![image](https://user-images.githubusercontent.com/1165144/219884392-19f641f9-48d9-4754-847d-bb7b2d4c01ac.png)
+
+Entrances are points on the map, we can locate them. It's normal that they have coordinates. The cave is the underground part, it cannot have a location, but we need to indicate them on the map when they are connected to several entrances (a network). The coordinates of the caves are therefore the average of the coordinates of the entrances associated with it. The coordinates of the cave and the entrance are identical if the cave is connected to a single entrance.
+
+And why are you storing latitude and longitude rather than a point?
+It's something to do, we hope to be able to change this documentation quickly
+
