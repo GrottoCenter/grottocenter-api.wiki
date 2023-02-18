@@ -48,6 +48,19 @@ Here is a diagram... different from the one we learn at school, simpler I hope
 
 # Documents managment
 
+This table has received data from the historical BBS and from the previous version of Grottocenter. some historical data will be phased out
+
+![image](https://user-images.githubusercontent.com/1165144/219891470-371e17d9-1ae0-458b-a3ed-f27520acd1da.png)
+
+* the junction tables allow to associate a document with several authors, several massifs, several regions (defined by the BBS and more up to date), several languages
+* Currently it is only possible to associate a document with an entrance or a cellar, a publisher, a library, a license, a type
+* The license corresponds to a row in the t_licence table that has been completed with the licenses defined in Karstlink
+* The document type corresponds to a row of the t_type table which has been completed with the different types of documents selected for Karstlink
+* -old- fields are historical data that is displayed in Grottocenter but no longer populated
+* A document can be associated with several files that have a type defined in t_file_format. This table contains the formats that were retained because they seemed relevant. this list is expected to evolve according to the needs
+
+![image](https://user-images.githubusercontent.com/1165144/219890043-4eda1013-cb02-4f01-baa2-774254d8593b.png)
+
 # FAQ
 
 Here are some answers before you ask the question...
