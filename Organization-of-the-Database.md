@@ -32,6 +32,22 @@ id_reviewer and date_reviewed correspond to information related to the last modi
 In Grottocenter nothing is deleted, we pass the is_deleted field to 1
 Often when an element is deleted it is because it corresponds to a duplicate. We will register the id of the object which is kept in redirect_to
 
+# caves management
+
+Here is a diagram... different from the one we learn at school, simpler I hope
+
+![image](https://user-images.githubusercontent.com/1165144/219885137-32fca8f8-6a86-4d32-ac71-b7e437c03808.png)
+
+* Caves can be connected to several entrances
+* Each entrance can be linked to several location, description, history, rigging, comment, which are the detailed information associated with the entrance
+* Caves can currently be associated with a description but they should soon be associated with all elements except location. Indeed there can be specific information for a particular entry and general information for the whole network
+* Each entry, network, organization, massif can have several names stored in the t_name table, but for now the application only manages one. Among the names there is one that is declared main
+* id_language refers to a row in the t_language table that contains all languages recognized as official languages in at least one country
+* id_country refers to a row in the t_country table that contains a list of countries recognized by the UN. It is not updated automatically
+* The t_document table has other identifiers to explain, but document management deserves a separate explanation
+
+# Documents managment
+
 # FAQ
 
 Here are some answers before you ask the question...
