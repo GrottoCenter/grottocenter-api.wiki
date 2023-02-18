@@ -52,7 +52,7 @@ This table has received data from the historical BBS and from the previous versi
 
 ![image](https://user-images.githubusercontent.com/1165144/219891470-371e17d9-1ae0-458b-a3ed-f27520acd1da.png)
 
-* the junction tables allow to associate a document with several authors, several massifs, several regions (defined by the BBS and more up to date), several languages
+* the junction tables allow to associate a document with several authors, several massifs, several regions (defined by the BBS and more up to date), several languages, several subjects.
 * Currently it is only possible to associate a document with an entrance or a cellar, a publisher, a library, a license, a type
 * The license corresponds to a row in the t_licence table that has been completed with the licenses defined in Karstlink
 * The document type corresponds to a row of the t_type table which has been completed with the different types of documents selected for Karstlink
