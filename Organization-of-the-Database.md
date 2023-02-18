@@ -59,8 +59,6 @@ This table has received data from the historical BBS and from the previous versi
 * -old- fields are historical data that is displayed in Grottocenter but no longer populated
 * A document can be associated with several files that have a type defined in t_file_format. This table contains the formats that were retained because they seemed relevant. this list is expected to evolve according to the needs
 
-![image](https://user-images.githubusercontent.com/1165144/219890043-4eda1013-cb02-4f01-baa2-774254d8593b.png)
-
 # FAQ
 
 Here are some answers before you ask the question...
