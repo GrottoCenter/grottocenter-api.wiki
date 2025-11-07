@@ -5,7 +5,7 @@
 When you need to write a new REST API route:
 
 1. Add the route to `config/routes.js`.
-2. Add the referred method to `api/v1/xxxx/your-method.js` with xxxx being the entity related to your method (cave, entrance, document, caver...)
+2. Add the referred method to `api/controllers/v1/xxxx/your-method.js` with xxxx being the entity related to your method (cave, entrance, document, caver...)
 3. In the method, if needed, use the CheckRightService. ✳️ The returned result must be (almost) always formatted by the ControllerService `treat` and `treatAndConvert` methods. If you need to send a response before hitting the ControllerService, use the custom responses in the `/api/responses` folder (badRequest, notFound, ok and so on...) instead of using `res.status()` or `res.send()`.
 4. Add the appropriate policy / policies to `config/policies.js`.
 5. If your method needs a database update (you need a new column or a new right for example), check if your local AND production databases are correctly set. :warning: Contact the Grottocenter administrators to update the production database: only them can do it!
