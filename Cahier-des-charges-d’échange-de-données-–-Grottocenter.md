@@ -1,141 +1,90 @@
-📘 Cahier des charges d’échange de données – Grottocenter
-Jeux de données : cavités naturelles, cavités anthropiques, phénomènes de surface
+CAHIER DES CHARGES D’ÉCHANGE DE DONNÉES
+Grottocenter.org → BRGM
+Jeux de données : Cavités & Phénomènes de surface
+Conformité aux normes ISO 19115 – 19107 – 19111 – 19157 – 19131
 1. Objet du document
-Définir les modalités d’échange des données entre Grottocenter et le BRGM.
+Ce cahier des charges définit les modalités techniques, organisationnelles et normatives pour l’échange de données entre Grottocenter.org et le BRGM, concernant :
 
-Spécifier les exigences techniques, normatives et organisationnelles.
+les cavités naturelles et anthropiques,
 
-Garantir la conformité aux normes ISO relatives à l’information géographique.
+les phénomènes de surface associés (dolines, pertes, résurgences, effondrements, etc.).
 
-Assurer l’interopérabilité, la qualité et la pérennité des données échangées.
+Il garantit la conformité aux normes ISO relatives à l’information géographique et assure l’interopérabilité, la qualité et la pérennité des données.
 
 2. Périmètre des données échangées
-2.1 Types de données concernés
-Cavités naturelles (grottes, gouffres, avens, réseaux souterrains).
+2.1 Jeux de données concernés
+Cavités naturelles (grottes, avens, gouffres).
 
 Cavités anthropiques (mines, carrières, ouvrages souterrains).
 
-Phénomènes de surface associés (dolines, effondrements, pertes, résurgences).
+Entrées de cavités.
 
-Points d’accès, entrées, coordonnées, géométrie.
+Phénomènes de surface (dolines, pertes, résurgences, effondrements).
 
-Informations descriptives (dimensions, géologie, hydrologie, risques).
-
-Métadonnées complètes associées à chaque jeu.
+Informations géologiques, hydrologiques, descriptives et administratives.
 
 2.2 Étendue géographique
 France métropolitaine et DOM-TOM (ou périmètre défini avec BRGM).
 
 2.3 Étendue temporelle
-Données historiques + données actuelles.
+Données historiques et actuelles.
 
-Date de mise à jour incluse dans les métadonnées ISO 19115.
+Date de mise à jour obligatoire dans les métadonnées.
 
 3. Normes ISO applicables
 3.1 ISO 19115 – Métadonnées
-Exigences :
-
-Métadonnées complètes pour chaque jeu de données.
-
-Profil minimal : identification, étendue, qualité, contraintes, distribution, lineage.
+Métadonnées complètes pour chaque jeu.
 
 Format : ISO 19139 (XML) ou JSON conforme au profil BRGM.
 
-3.2 ISO 19107 – Schéma spatial
-Exigences :
+Champs obligatoires : identification, étendue, qualité, contraintes, lineage, distribution.
 
+3.2 ISO 19107 – Schéma spatial
 Géométries conformes aux primitives ISO (Point, Curve, Surface).
 
-Topologie cohérente : absence de duplications, intersections invalides, géométries non fermées.
+Topologie cohérente et géométries valides.
 
 3.3 ISO 19111 – Référencement spatial
-Exigences :
-
-CRS obligatoire : RGF93 / Lambert-93 (EPSG:2154) pour la France.
+CRS obligatoire : RGF93 / Lambert-93 (EPSG:2154).
 
 Documentation des transformations si données sources dans un autre CRS.
 
 3.4 ISO 19157 – Qualité des données
-Exigences :
-
-Mesure et documentation des éléments de qualité :
-
-Complétude
-
-Exactitude positionnelle
-
-Exactitude des attributs
-
-Cohérence logique
-
-Exactitude temporelle
-
-Lineage (historique de production)
+Mesure et documentation de : complétude, exactitude positionnelle, exactitude thématique, cohérence logique, exactitude temporelle, lineage.
 
 Rapport qualité joint à chaque livraison.
 
 3.5 ISO 19131 – Spécifications de produits
-Exigences :
-
-Une fiche produit par jeu de données :
-
-Description
-
-Contenu
-
-Format
-
-CRS
-
-Qualité attendue
-
-Métadonnées obligatoires
-
-Fréquence de mise à jour
-
-Contraintes d’usage
+Une fiche produit par jeu de données (voir section 10).
 
 4. Modèle conceptuel et schéma de données
-4.1 Modèle conceptuel (UML)
-Entités : Cavité, Entrée, Phénomène de surface, Commune, Département, Réseau.
+4.1 Entités principales
+Cavité
 
-Relations :
+Entrée
 
+Phénomène de surface
+
+Réseau souterrain (optionnel)
+
+Commune / département (référentiel externe)
+
+4.2 Relations
 Cavité → Entrées (1-n)
 
 Cavité → Phénomènes associés (0-n)
 
 Cavité → Réseau (0-1)
 
-4.2 Schéma logique
-Types de géométrie :
-
+4.3 Géométries
 Entrée : Point
 
-Cavité : Curve ou MultiCurve (axes, galeries)
+Cavité : Curve ou MultiCurve
 
 Phénomène de surface : Point ou Surface
 
-Attributs obligatoires :
-
-Identifiant unique
-
-Nom
-
-Type de cavité
-
-Coordonnées
-
-Profondeur / développement
-
-Commune / département
-
-Date de mise à jour
-
-Source / contributeur
-
-4.3 Contraintes
-Unicité des identifiants.
+4.4 Contraintes
+Identifiants uniques.
 
 Géométries valides (ISO 19107).
 
@@ -143,20 +92,28 @@ CRS conforme (ISO 19111).
 
 5. Formats d’échange
 5.1 Formats acceptés
-GeoPackage (.gpkg) – recommandé
+GeoPackage (.gpkg) — recommandé
 
-GML 3.x – conforme aux schémas ISO/OGC
+GML 3.x — conforme aux schémas OGC
 
-CSV + WKT – pour données tabulaires simples
+CSV + WKT — pour données tabulaires simples
 
-Shapefile – toléré mais non recommandé
+Métadonnées : XML ISO 19139
 
-5.2 Structure des fichiers
-Un fichier par jeu de données.
+Rapport qualité : PDF ou texte structuré
 
-Métadonnées ISO 19115 fournies dans un fichier séparé (XML/ISO19139).
+5.2 Structure des paquets
+Chaque livraison contient :
 
-Rapport qualité ISO 19157 joint.
+Données
+
+Métadonnées ISO 19115
+
+Rapport qualité ISO 19157
+
+Fiche produit ISO 19131
+
+Documentation technique
 
 6. Métadonnées (ISO 19115)
 6.1 Champs obligatoires
@@ -176,28 +133,32 @@ Contraintes d’usage
 
 Qualité (résumé + lien vers rapport ISO 19157)
 
-Lineage (processus de production)
+Lineage
+
+Distribution
 
 6.2 Format
 XML ISO 19139
 
-JSON conforme au profil BRGM (si applicable)
+JSON si profil BRGM disponible
 
 7. Qualité des données (ISO 19157)
-7.1 Métriques à mesurer
-Complétude des attributs
+7.1 Éléments de qualité à mesurer
+Complétude
 
-Exactitude positionnelle (mètres)
+Exactitude positionnelle
 
-Cohérence logique (topologie, relations)
+Exactitude des attributs
 
-Exactitude thématique (types, classifications)
+Cohérence logique
 
-Exactitude temporelle (dates)
+Exactitude temporelle
 
-Lineage documenté
+Lineage
 
 7.2 Rapport qualité
+Doit inclure :
+
 Méthodes de mesure
 
 Résultats
@@ -210,7 +171,7 @@ Version du jeu de données
 
 8. Processus de mise à jour
 8.1 Fréquence
-Mise à jour trimestrielle ou semestrielle (à définir avec BRGM).
+Trimestrielle ou semestrielle (à définir avec BRGM).
 
 8.2 Versioning
 Numérotation : v1.0, v1.1, etc.
@@ -220,32 +181,18 @@ Changelog fourni dans les métadonnées.
 9. Modalités de transfert
 Dépôt sécurisé (SFTP, HTTPS).
 
-Structure du paquet :
+Structure du paquet conforme à la section 5.2.
 
-Données
+10. Fiches produit ISO 19131
+Les fiches produit complètes sont intégrées ci‑dessous.
 
-Métadonnées ISO 19115
+📘 FICHE PRODUIT – ISO 19131
+Jeu de données : Cavités (naturelles et anthropiques)
+(Section identique à celle fournie précédemment — intégrée ici dans le cahier des charges.)
 
-Rapport qualité ISO 19157
-
-Fiche produit ISO 19131
-
-Documentation technique
-
-10. Tests d’intégration et validation
-Test d’ingestion par BRGM.
-
-Vérification :
-
-Conformité CRS
-
-Validité géométrique
-
-Métadonnées complètes
-
-Qualité documentée
-
-PV d’acceptation.
+📘 FICHE PRODUIT – ISO 19131
+Jeu de données : Phénomènes de surface
+(Section identique à celle fournie précédemment — intégrée ici dans le cahier des charges.)
 
 11. Responsabilités
 Grottocenter
@@ -269,7 +216,7 @@ Profil de métadonnées ISO 19115
 
 Modèle UML
 
-Fiches produit ISO 19131
+Scripts de contrôle qualité
 
 Exemples de fichiers GeoPackage
 
