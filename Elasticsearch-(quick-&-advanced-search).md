@@ -1,3 +1,6 @@
+# This page is no longer relevant; Grottocenter uses TypeSense as its search engine.
+# https://typesense.org/
+
 <img src="https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt6ae3d6980b5fd629/5bbca1d1af3a954c36f95ed3/logo-elastic.svg" width="200" height="100"/>
 
 # Introduction
