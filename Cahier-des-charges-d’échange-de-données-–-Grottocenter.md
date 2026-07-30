@@ -1,10 +1,9 @@
 CAHIER DES CHARGES DE MISE A DISPOSITION DE DONNÉES
 site Grottocenter.org édité par l'association Wikicaves 
-Jeux de données : Cavités
 Conformité aux normes ISO 19115 – 19107 – 19111 – 19157 – 19131
 
 # 1. Objet du document
-Ce cahier des charges définit les modalités techniques, organisationnelles et normatives pour la mise a disposition de données par le site https://grottocenter.org concernant les cavités naturelles et anthropiques,
+Ce cahier des charges définit les modalités techniques, organisationnelles et normatives pour la mise a disposition de données par le site https://grottocenter.org concernant les cavités naturelles et anthropiques
 
 Il garantit la conformité aux normes ISO relatives à l’information géographique et assure l’interopérabilité, la qualité et la pérennité des données.
 
@@ -12,9 +11,13 @@ Il garantit la conformité aux normes ISO relatives à l’information géograph
 # 2.1 Jeux de données concernés
 * Cavités, 
 * Entrées de cavités,
+Les cavités et les entrées de cavités sont associés a des jeux de données qui sont également fournis et qui concernent
+* Organisations,
+* Massifs,
+* Documents
 
 ## 2.2 Étendue géographique
-Ensemble de la planète
+Global
 
 ## 2.3 Étendue temporelle
 Données historiques et actuelles.
@@ -25,10 +28,13 @@ La date de mise à jour figure dans les métadonnées associées a chaque jeu de
 Métadonnées complètes pour chaque jeu.
 Format : JSON
 Entrées de cavité : https://api.grottocenter.org/api/v1/entrances/id
-Cavité : https://api.grottocenter.org/api/v1/caves/id
+Cavité : https://api.grottocenter.org/api/v1/persons/id
+Organisation : https://api.grottocenter.org/api/v1/organizations/id
+Document : https://api.grottocenter.org/api/v1/documents/id
+Massifs : https://api.grottocenter.org/api/v1/massifs/id
 
 ## 3.2 ISO 19107 – Schéma spatial
-Géométries conformes aux primitives ISO (Point).
+Géométries conformes aux primitives ISO (Point, Multi Curve).
 
 ## 3.3 ISO 19111 – Référencement spatial
 CRS : WGS 84 (EPSG:4326).
@@ -47,10 +53,16 @@ Entrée
 
 ## 4.2 Relations
 Cavité → Entrées (1-n)
+Cavité  → Document
+Cavité → Massif
+Cavité
 
 ## 4.3 Géométries
 Entrée : Point
 Cavité : Point calculé a partir de la moyenne des valeurs des points des entrées associées à la cavité
+Massif : Multi Curve
+Organisation : Point
+Document : pas de géométrie
 
 ## 4.4 Contraintes
 * Identifiants uniques.
@@ -69,17 +81,21 @@ Chaque livraison contient :
 * Rapport qualité ISO 19157
 * Fiche produit ISO 19131
 * Documentation technique
+
 <img width="230" height="130" alt="image" src="https://github.com/user-attachments/assets/875eb4a1-050c-44c4-9bbc-0dd75551e98a" />
 <img width="115" height="95" alt="image" src="https://github.com/user-attachments/assets/4eefee34-9f92-4072-abc2-79a72b97aa0f" />
 <img width="166" height="198" alt="image" src="https://github.com/user-attachments/assets/79eb82d2-b5c9-49b6-82a3-2ae6dfe484f4" />
 
 # 6. Métadonnées (ISO 19115)
 
-Cette section définit le profil de métadonnées ISO 19115 que Grottocenter utilisera pour fournir des métadonnées complètes, normalisées et compatibles.
+Cette section définit le profil de métadonnées ISO 19115 que Grottocenter utilise pour fournir des métadonnées complètes, normalisées et compatibles.
 
 Ce profil est obligatoire pour tous les jeux de données livrés :
 * Cavités
 * Entrées de cavités
+* Documents
+* Massifs
+* Organisations
 
 Il est conforme à :
 
@@ -90,23 +106,26 @@ Il est conforme à :
 ## 6.1. Métadonnées fournies
 
 A. Identification du jeu de données (obligatoire)
-Chaque jeu doit inclure :
+Chaque jeu de données comporte :
 
-* title : nom du jeu
-* abstract : résumé clair et concis
-* purpose : objectif du jeu
-* status : état (completed, ongoing)
-* pointOfContact : organisation responsable (Grottocenter)
-* date : date de création ou mise à jour
-* language : fr
+* title : Data made available by the Wikicaves association
+* abstract : Global subsurface data comprising datasets on cave entrances and caves, organizations, documents related to caves, and links between cave entrances and territories.
+* purpose : The datasets aim to establish the global reference for karst and the underground environment.
+* status : ongoing
+* pointOfContact : Wikicaves Association contact@grottocenter.org
+* date : Update date
+* language : en
 * topicCategory : geoscientificInformation
 
 B. Étendue spatiale et temporelle (obligatoire)
-* geographicExtent : bounding box France métropolitaine
-* temporalExtent : période couverte (si applicable)
+* geographicExtent:
+  westBoundLongitude: -180
+  eastBoundLongitude: 180
+  southBoundLatitude: -90
+  northBoundLatitude: 90
 
 C. Système de référence (obligatoire)
-* referenceSystemInfo : EPSG:2154 (RGF93 / Lambert-93)
+* referenceSystemInfo : EPSG:4326 (GWS 84)
 
 D. Qualité des données (ISO 19157) (obligatoire)
 * lineage : historique de production
@@ -116,21 +135,20 @@ D. Qualité des données (ISO 19157) (obligatoire)
 * rapport qualité inclus dans les métadonnées
 
 E. Contraintes d’accès et d’utilisation (obligatoire)
-* useConstraints : licence (ODbL, CC-BY ou autre selon accord BRGM)
-* accessConstraints : restrictions éventuelles (ex : cavités sensibles)
+* useConstraints: Unless otherwise noted, copyright-protected content is licensed under CC-BY-SA, and content not subject to copyright is licensed under ODbL.
+* accessConstraints: To comply with applicable laws or to protect cave entrances designated by users as sensitive, information regarding certain cave entrances is inaccessible. The affected entrances are marked with metadata that allows them to be identified.
 
 F. Distribution (obligatoire)
-* distributionFormat : JSON
-* transferOptions : HTTPS
+* distributionFormat: JSON (.json .zip)
+* transferOptions: HTTPS
 
 G. Métadonnées elles-mêmes (obligatoire)
-* metadataIdentifier : identifiant unique
-* metadataStandardName : ISO 19115
-* metadataStandardVersion : 2014
-* metadataDateStamp : date de création des métadonnées
+* metadataIdentifier: unique identifier
+* metadataStandardName: ISO 19115
+* metadataStandardVersion: 2014
+* metadataDateStamp: metadata creation date
 
-## 6.2. Gabarit XML ISO 19139 intégré au cahier des charges
-Ce gabarit doit être utilisé pour toutes les livraisons :
+## 6.2. Gabarit XML ISO 19139 utilisé pour toutes les livraisons :
 
 
 <?xml version="1.0" encoding="UTF-8"?>
@@ -143,7 +161,7 @@ Ce gabarit doit être utilisé pour toutes les livraisons :
     http://schemas.opengis.net/iso/19139/20070417/gmd/gmd.xsd">
 
   <gmd:fileIdentifier>
-    <gco:CharacterString>grottocenter-{jeu}-{version}</gco:CharacterString>
+    <gco:CharacterString>**Grottocenter-{Date}**</gco:CharacterString>
   </gmd:fileIdentifier>
 
   <gmd:metadataStandardName>
@@ -155,7 +173,7 @@ Ce gabarit doit être utilisé pour toutes les livraisons :
   </gmd:metadataStandardVersion>
 
   <gmd:dateStamp>
-    <gco:Date>{date}</gco:Date>
+    <gco:Date>**{date}**</gco:Date>
   </gmd:dateStamp>
 
   <gmd:identificationInfo>
@@ -163,13 +181,13 @@ Ce gabarit doit être utilisé pour toutes les livraisons :
       <gmd:citation>
         <gmd:CI_Citation>
           <gmd:title>
-            <gco:CharacterString>{titre}</gco:CharacterString>
+            <gco:CharacterString>Data made available by the Wikicaves association</gco:CharacterString>
           </gmd:title>
         </gmd:CI_Citation>
       </gmd:citation>
 
       <gmd:abstract>
-        <gco:CharacterString>{resume}</gco:CharacterString>
+        <gco:CharacterString>Global subsurface data comprising datasets on cave entrances and caves, organizations, documents related to caves, and links between cave entrances and territories.</gco:CharacterString>
       </gmd:abstract>
 
       <gmd:topicCategory>
@@ -180,10 +198,10 @@ Ce gabarit doit être utilisé pour toutes les livraisons :
         <gmd:EX_Extent>
           <gmd:geographicElement>
             <gmd:EX_GeographicBoundingBox>
-              <gmd:westBoundLongitude><gco:Decimal>-5.0</gco:Decimal></gmd:westBoundLongitude>
-              <gmd:eastBoundLongitude><gco:Decimal>10.0</gco:Decimal></gmd:eastBoundLongitude>
-              <gmd:southBoundLatitude><gco:Decimal>41.0</gco:Decimal></gmd:southBoundLatitude>
-              <gmd:northBoundLatitude><gco:Decimal>51.0</gco:Decimal></gmd:northBoundLatitude>
+              <gmd:westBoundLongitude><gco:Decimal>-180</gco:Decimal></gmd:westBoundLongitude>
+              <gmd:eastBoundLongitude><gco:Decimal>180</gco:Decimal></gmd:eastBoundLongitude>
+              <gmd:southBoundLatitude><gco:Decimal>-90</gco:Decimal></gmd:southBoundLatitude>
+              <gmd:northBoundLatitude><gco:Decimal>90</gco:Decimal></gmd:northBoundLatitude>
             </gmd:EX_GeographicBoundingBox>
           </gmd:geographicElement>
         </gmd:EX_Extent>
@@ -196,7 +214,7 @@ Ce gabarit doit être utilisé pour toutes les livraisons :
     <gmd:MD_ReferenceSystem>
       <gmd:referenceSystemIdentifier>
         <gmd:RS_Identifier>
-          <gmd:code><gco:CharacterString>EPSG:2154</gco:CharacterString></gmd:code>
+          <gmd:code><gco:CharacterString>EPSG:4326</gco:CharacterString></gmd:code>
         </gmd:RS_Identifier>
       </gmd:referenceSystemIdentifier>
     </gmd:MD_ReferenceSystem>
@@ -216,7 +234,7 @@ Ce gabarit doit être utilisé pour toutes les livraisons :
       <gmd:lineage>
         <gmd:LI_Lineage>
           <gmd:statement>
-            <gco:CharacterString>{lineage}</gco:CharacterString>
+            <gco:CharacterString>Embedded in the metadata: measurement precision for points, data quality assessment, and update history.</gco:CharacterString>
           </gmd:statement>
         </gmd:LI_Lineage>
       </gmd:lineage>
@@ -227,43 +245,11 @@ Ce gabarit doit être utilisé pour toutes les livraisons :
 </gmd:MD_Metadata>
 
 
-
-
-## 6.1 Champs obligatoires
-* Titre
-* Résumé
-* Responsable / contact
-* Date de création / mise à jour
-* Étendue géographique
-* CRS
-* Contraintes d’usage
-* Qualité (résumé + lien vers rapport ISO 19157)
-* Lineage
-* Distribution
-
 ## 6.2 Format
 XML ISO 19139
 
-## 6.3. Règles de gestion du profil Grottocenter
-Identifiant unique obligatoire :
-grottocenter-{jeu}-{version}
-CRS obligatoire : EPSG:2154
-Résumé obligatoire
-Lineage obligatoire
-Rapport qualité ISO 19157 obligatoire
-Métadonnées versionnées avec les données
-
-## 6.4. Intégration dans les livraisons
-Chaque livraison Grottocenter doit contenir :
-
-* Données (GeoPackage / GML)
-* Métadonnées ISO 19115 (XML ISO 19139)
-* Rapport qualité ISO 19157
-* Fiche produit ISO 19131
-* Documentation technique
-
 # 7. Qualité des données (ISO 19157)
-## 7.1 Éléments de qualité à mesurer
+## 7.1 Éléments de qualité mesurés
 * Complétude
 * Exactitude positionnelle
 * Exactitude des attributs
@@ -272,12 +258,16 @@ Chaque livraison Grottocenter doit contenir :
 * Lineage
 
 ## 7.2 Rapport qualité
-Doit inclure :
+Le rapport qualité est inclus dans les métadonnées, il comporte:
 
-* Méthodes de mesure
-* Résultats
-* Taux d’erreur
-* Actions correctives
+Pour les données de type point associé aux entrées de cavité
+* précision de la mesure exprimé en mètre
+Pour l'ensemble des métadonnées associées a une cavité et à ses entrées
+* Un indice sur 100, mis a jour toutes les 24 heures, calculé de la manière suivante
+<img width="547" height="507" alt="image" src="https://github.com/user-attachments/assets/e186d1f5-c8c6-43f6-a349-fc6bd4e6df37" />
+
+
+Pour l'ensemble des jeux de données
 * Version du jeu de données
 
 # 8. Processus de mise à jour
@@ -295,7 +285,8 @@ Structure du paquet conforme à la section 5.2.
 Les fiches produit complètes sont intégrées ci‑dessous.
 
 FICHE PRODUIT – ISO 19131
-Jeu de données : Cavités (naturelles et anthropiques)
+Produit : Organisations liées au milieu souterrain
+
 
 # 11. Responsabilités
 L'association Wikicaves est responsable de
