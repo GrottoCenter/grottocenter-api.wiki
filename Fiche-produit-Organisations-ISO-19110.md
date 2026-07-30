@@ -14,7 +14,7 @@ Il inclut les attributs administratifs, géographiques, relationnels et document
 # 3. Types d’objets géographiques
 * Feature Type : Organisation
 * Définition : entité représentant un club, une association ou une organisation liée au milieu souterrain, incluant son identité, sa localisation, ses membres, les cavités qu'elle a exploré et les revues qu'elle a édité.
-* Identifiant : Organization/id
+* Identifiant : organizations/id
 
 Caractéristiques géométriques
 * Géométrie : Point
