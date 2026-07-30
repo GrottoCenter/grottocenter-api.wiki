@@ -258,10 +258,10 @@ Le rapport qualité est inclus dans les métadonnées, il comporte:
 
 Pour les données de type point associé aux entrées de cavité
 * précision de la mesure exprimé en mètre
+
 Pour l'ensemble des métadonnées associées a une cavité et à ses entrées
 * Un indice sur 100, mis a jour toutes les 24 heures, calculé de la manière suivante
 <img width="547" height="507" alt="image" src="https://github.com/user-attachments/assets/e186d1f5-c8c6-43f6-a349-fc6bd4e6df37" />
-
 
 Pour l'ensemble des jeux de données
 * Version du jeu de données
