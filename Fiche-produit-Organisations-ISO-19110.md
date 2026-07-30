@@ -11,7 +11,7 @@ Niveau : Entité individuelle (feature type)
 Ce catalogue décrit le type d’objet Organisations liées au milieu souterrain, tel qu’utilisé dans Grottocenter.
 Il inclut les attributs administratifs, géographiques, relationnels et documentaires associés à une organisation.
 
-# 3. Types d’objets géographiques (Feature Types)
+# 3. Types d’objets géographiques
 * Feature Type : Organisation
 * Définition : entité représentant un club, une association ou une organisation liée au milieu souterrain, incluant son identité, sa localisation, ses membres, les cavités qu'elle a exploré et les revues qu'elle a édité.
 * Identifiant : Organization/id
@@ -21,7 +21,7 @@ Caractéristiques géométriques
 * Système de coordonnées : WGS84 (EPSG:4326)
 * Attributs géométriques : latitude, longitude
 
-# 4. Attributs du Feature Type
+# 4. Attributs des organisations
 
 ## 4.1. Attributs d’identification
 
