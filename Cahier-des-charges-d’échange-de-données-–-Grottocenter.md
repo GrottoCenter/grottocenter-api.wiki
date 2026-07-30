@@ -282,10 +282,10 @@ Dépôt sécurisé (HTTPS).
 Structure du paquet conforme à la section 5.2.
 
 # 10. Fiches produit ISO 19131
-Les fiches produit complètes sont intégrées ci‑dessous.
+Les fiches produit complètes font l'objet de pages dédiées, le lien vers ces pages est indiqué ci-dessous
 
 FICHE PRODUIT – ISO 19131
-Produit : Organisations liées au milieu souterrain
+* [Organisations](https://github.com/GrottoCenter/grottocenter-api/wiki/Fiche-produit-Organisations-ISO-19110)
 
 
 # 11. Responsabilités
