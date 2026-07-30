@@ -145,98 +145,98 @@ G. Métadonnées elles-mêmes (obligatoire)
 ## 6.2. Gabarit XML ISO 19139 utilisé pour toutes les livraisons :
 
 
-`<?xml version="1.0" encoding="UTF-8"?>`
-`<gmd:MD_Metadata`
-    `xmlns:gmd="http://www.isotc211.org/2005/gmd"`
-    `xmlns:gco="http://www.isotc211.org/2005/gco"`
-    `xmlns:gml="http://www.opengis.net/gml"`
-    `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
-    `xsi:schemaLocation="http://www.isotc211.org/2005/gmd`
-    `http://schemas.opengis.net/iso/19139/20070417/gmd/gmd.xsd">`
+`<?xml version="1.0" encoding="UTF-8"?>
+<gmd:MD_Metadata
+    xmlns:gmd="http://www.isotc211.org/2005/gmd"
+    xmlns:gco="http://www.isotc211.org/2005/gco"
+    xmlns:gml="http://www.opengis.net/gml"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.isotc211.org/2005/gmd
+    http://schemas.opengis.net/iso/19139/20070417/gmd/gmd.xsd">
 
-  `<gmd:fileIdentifier>`
-    `<gco:CharacterString>**Grottocenter-{Date}**</gco:CharacterString>`
-  `</gmd:fileIdentifier>`
+  <gmd:fileIdentifier>
+    <gco:CharacterString>**Grottocenter-{Date}**</gco:CharacterString>
+  </gmd:fileIdentifier>
 
-  `<gmd:metadataStandardName>`
-    `<gco:CharacterString>ISO 19115</gco:CharacterString>`
-  `</gmd:metadataStandardName>`
+  <gmd:metadataStandardName>
+    <gco:CharacterString>ISO 19115</gco:CharacterString>
+  </gmd:metadataStandardName>
 
-  `<gmd:metadataStandardVersion>`
-    `<gco:CharacterString>2014</gco:CharacterString>`
-  `</gmd:metadataStandardVersion>`
+  <gmd:metadataStandardVersion>
+    <gco:CharacterString>2014</gco:CharacterString>
+  </gmd:metadataStandardVersion>
 
-  `<gmd:dateStamp>`
-    `<gco:Date>**{date}**</gco:Date>`
-  `</gmd:dateStamp>`
+  <gmd:dateStamp>
+    <gco:Date>**{date}**</gco:Date>
+  </gmd:dateStamp>
 
-  `<gmd:identificationInfo>`
-    `<gmd:MD_DataIdentification>`
-      `<gmd:citation>`
-        `<gmd:CI_Citation>`
-          `<gmd:title>`
-            `<gco:CharacterString>Data made available by the Wikicaves association</gco:CharacterString>`
-          `</gmd:title>`
-        `</gmd:CI_Citation>`
-      `</gmd:citation>`
+  <gmd:identificationInfo>
+    <gmd:MD_DataIdentification>
+      <gmd:citation>
+        <gmd:CI_Citation>
+          <gmd:title>
+            <gco:CharacterString>Data made available by the Wikicaves association</gco:CharacterString>
+          </gmd:title>
+        </gmd:CI_Citation>
+      </gmd:citation>
 
-      `<gmd:abstract>`
-        `<gco:CharacterString>Global subsurface data comprising datasets on cave entrances and caves, organizations, documents related to caves, and links between cave entrances and territories.</gco:CharacterString>`
-      `</gmd:abstract>`
+      <gmd:abstract>
+        <gco:CharacterString>Global subsurface data comprising datasets on cave entrances and caves, organizations, documents related to caves, and links between cave entrances and territories.</gco:CharacterString>
+      </gmd:abstract>
 
-      `<gmd:topicCategory>`
-        `<gmd:MD_TopicCategoryCode>geoscientificInformation</gmd:MD_TopicCategoryCode>`
-      `</gmd:topicCategory>`
+      <gmd:topicCategory>
+        <gmd:MD_TopicCategoryCode>geoscientificInformation</gmd:MD_TopicCategoryCode>
+      </gmd:topicCategory>
 
-      `<gmd:extent>`
-        `<gmd:EX_Extent>`
-          `<gmd:geographicElement>`
-            `<gmd:EX_GeographicBoundingBox>`
-              `<gmd:westBoundLongitude><gco:Decimal>-180</gco:Decimal></gmd:westBoundLongitude>`
-              `<gmd:eastBoundLongitude><gco:Decimal>180</gco:Decimal></gmd:eastBoundLongitude>`
-              `<gmd:southBoundLatitude><gco:Decimal>-90</gco:Decimal></gmd:southBoundLatitude>`
-              `<gmd:northBoundLatitude><gco:Decimal>90</gco:Decimal></gmd:northBoundLatitude>`
-            `</gmd:EX_GeographicBoundingBox>`
-          `</gmd:geographicElement>`
-        `</gmd:EX_Extent>`
-      `</gmd:extent>`
+      <gmd:extent>
+        <gmd:EX_Extent>
+          <gmd:geographicElement>
+            <gmd:EX_GeographicBoundingBox>
+              <gmd:westBoundLongitude><gco:Decimal>-180</gco:Decimal></gmd:westBoundLongitude>
+              <gmd:eastBoundLongitude><gco:Decimal>180</gco:Decimal></gmd:eastBoundLongitude>
+              <gmd:southBoundLatitude><gco:Decimal>-90</gco:Decimal></gmd:southBoundLatitude>
+              <gmd:northBoundLatitude><gco:Decimal>90</gco:Decimal></gmd:northBoundLatitude>
+            </gmd:EX_GeographicBoundingBox>
+          </gmd:geographicElement>
+        </gmd:EX_Extent>
+      </gmd:extent>
 
-    `</gmd:MD_DataIdentification>`
-  `</gmd:identificationInfo>`
+    </gmd:MD_DataIdentification>
+  </gmd:identificationInfo>
 
-  `<gmd:referenceSystemInfo>`
-    `<gmd:MD_ReferenceSystem>`
-      `<gmd:referenceSystemIdentifier>`
-        `<gmd:RS_Identifier>`
-          `<gmd:code><gco:CharacterString>EPSG:4326</gco:CharacterString></gmd:code>`
-        `</gmd:RS_Identifier>`
-      `</gmd:referenceSystemIdentifier>`
-    `</gmd:MD_ReferenceSystem>`
-  `</gmd:referenceSystemInfo>`
+  <gmd:referenceSystemInfo>
+    <gmd:MD_ReferenceSystem>
+      <gmd:referenceSystemIdentifier>
+        <gmd:RS_Identifier>
+          <gmd:code><gco:CharacterString>EPSG:4326</gco:CharacterString></gmd:code>
+        </gmd:RS_Identifier>
+      </gmd:referenceSystemIdentifier>
+    </gmd:MD_ReferenceSystem>
+  </gmd:referenceSystemInfo>
 
-  `<gmd:dataQualityInfo>`
-    `<gmd:DQ_DataQuality>`
-      `<gmd:scope>`
-        `<gmd:DQ_Scope>`
-          `<gmd:level>`
-            `<gmd:MD_ScopeCode codeList="http://www.isotc211.org/2005/resources/codeList.xml#MD_ScopeCode"`
-                              `codeListValue="dataset"/>`
-          `</gmd:level>`
-        `</gmd:DQ_Scope>`
-      `</gmd:scope>`
+  <gmd:dataQualityInfo>
+    <gmd:DQ_DataQuality>
+      <gmd:scope>
+        <gmd:DQ_Scope>
+          <gmd:level>
+            <gmd:MD_ScopeCode codeList="http://www.isotc211.org/2005/resources/codeList.xml#MD_ScopeCode"
+                              codeListValue="dataset"/>
+          </gmd:level>
+        </gmd:DQ_Scope>
+      </gmd:scope>
 
-      `<gmd:lineage>`
-        `<gmd:LI_Lineage>`
-          `<gmd:statement>`
-            `<gco:CharacterString>Embedded in the metadata: measurement precision for points, data quality assessment, and update history.</gco:CharacterString>`
-          `</gmd:statement>`
-        `</gmd:LI_Lineage>`
-      `</gmd:lineage>`
+      <gmd:lineage>
+        <gmd:LI_Lineage>
+          <gmd:statement>
+            <gco:CharacterString>Embedded in the metadata: measurement precision for points, data quality assessment, and update history.</gco:CharacterString>
+          </gmd:statement>
+        </gmd:LI_Lineage>
+      </gmd:lineage>
 
-    `</gmd:DQ_DataQuality>`
-  `</gmd:dataQualityInfo>`
+    </gmd:DQ_DataQuality>
+  </gmd:dataQualityInfo>
 
-`</gmd:MD_Metadata>`
+</gmd:MD_Metadata>
 
 
 ## 6.2 Format
