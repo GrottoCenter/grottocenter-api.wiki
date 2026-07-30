@@ -56,11 +56,11 @@ Une fiche produit par jeu de données (voir section 10).
 Les relation sont spécifiées dans les fiches produits
 
 ## 4.3 Géométries
-Entrée : Point
-Cavité : Point calculé a partir de la moyenne des valeurs des points des entrées associées à la cavité
-Massif : Multi Curve
-Organisation : Point
-Document : pas de géométrie
+* Entrée : Point
+* Cavité : Point calculé a partir de la moyenne des valeurs des points des entrées associées à la cavité
+* Massif : Multi Curve
+* Organisation : Point
+* Document : pas de géométrie
 
 ## 4.4 Contraintes
 * Identifiants uniques.
