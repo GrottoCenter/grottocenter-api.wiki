@@ -145,7 +145,7 @@ G. Métadonnées elles-mêmes (obligatoire)
 ## 6.2. Gabarit XML ISO 19139 utilisé pour toutes les livraisons :
 
 
-`<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <gmd:MD_Metadata
     xmlns:gmd="http://www.isotc211.org/2005/gmd"
     xmlns:gco="http://www.isotc211.org/2005/gco"
