@@ -48,14 +48,11 @@ Une fiche produit par jeu de données (voir section 10).
 
 # 4. Modèle conceptuel et schéma de données
 ## 4.1 Entités principales
-Cavité
-Entrée
+* Cavités
+* Entrée de cavités
 
 ## 4.2 Relations
-Cavité → Entrées (1-n)
-Cavité  → Document
-Cavité → Massif
-Cavité
+Les relation sont spécifiées dans les fiches produits
 
 ## 4.3 Géométries
 Entrée : Point
@@ -81,10 +78,6 @@ Chaque livraison contient :
 * Rapport qualité ISO 19157
 * Fiche produit ISO 19131
 * Documentation technique
-
-<img width="230" height="130" alt="image" src="https://github.com/user-attachments/assets/875eb4a1-050c-44c4-9bbc-0dd75551e98a" />
-<img width="115" height="95" alt="image" src="https://github.com/user-attachments/assets/4eefee34-9f92-4072-abc2-79a72b97aa0f" />
-<img width="166" height="198" alt="image" src="https://github.com/user-attachments/assets/79eb82d2-b5c9-49b6-82a3-2ae6dfe484f4" />
 
 # 6. Métadonnées (ISO 19115)
 
@@ -128,11 +121,11 @@ C. Système de référence (obligatoire)
 * referenceSystemInfo : EPSG:4326 (GWS 84)
 
 D. Qualité des données (ISO 19157) (obligatoire)
+Le rapport qualité est inclus dans les métadonnées fournies avec le jeu de données et comporte
+
 * lineage : historique de production
-* dataQualityInfo :
+* dataQualityInfo : exprimé en % et calculé a partir d'informations relatives à la complétude, l'exactitude positionnelle, la cohérence logique, l'exactitude thématique, l'exactitude temporelle
 * scope = dataset
-* report = complétude, exactitude positionnelle, cohérence logique, exactitude thématique, exactitude temporelle
-* rapport qualité inclus dans les métadonnées
 
 E. Contraintes d’accès et d’utilisation (obligatoire)
 * useConstraints: Unless otherwise noted, copyright-protected content is licensed under CC-BY-SA, and content not subject to copyright is licensed under ODbL.
