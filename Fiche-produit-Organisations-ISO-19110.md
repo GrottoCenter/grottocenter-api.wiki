@@ -3,7 +3,7 @@ Titre du catalogue : Catalogue des objets – Organisations liées au milieu sou
 
 Version : Date de la version
 Langue : multilingue
-Responsable : Assiciation Wikicaves
+Responsable : Association Wikicaves
 Portée : Objet géographique de type Organisation
 Niveau : Entité individuelle (feature type)
 
@@ -13,16 +13,14 @@ Il inclut les attributs administratifs, géographiques, relationnels et document
 
 # 3. Types d’objets géographiques (Feature Types)
 ## 3.1. Feature Type : Organisation
-Définition
-Entité représentant un club, une association ou une organisation liée à la spéléologie, incluant son identité, sa localisation, ses membres et ses documents associés.
+Définition : entité représentant un club, une association ou une organisation liée au milieu souterrain, incluant son identité, sa localisation, ses membres, les cavités qu'elle a exploré et les revues qu'elle a édité.
 
-Identifiant du type
-Organization/id
+Identifiant du type Organization/id
 
 Caractéristiques géométriques
-Géométrie : Point
-Système de coordonnées : WGS84 (EPSG:4326)
-Attributs géométriques : latitude, longitude
+* Géométrie : Point
+* Système de coordonnées : WGS84 (EPSG:4326)
+* Attributs géométriques : latitude, longitude
 
 # 4. Attributs du Feature Type
 
@@ -36,7 +34,7 @@ Attributs géométriques : latitude, longitude
 | language       | String   | Langue principale de l’organisation          |
 | yearBirth      | Integer  | Année de création                            |
 
-## 4.2. Attributs administratifs
+## 4.2. Attributs de gestion
 
 | Nom             | Type        | Description                                      |
 |-----------------|-------------|--------------------------------------------------|
@@ -45,7 +43,7 @@ Attributs géométriques : latitude, longitude
 | dateInscription | DateTime    | Date d’inscription dans Grottocenter             |
 | dateReviewed    | DateTime    | Date de dernière révision                        |
 | author          | Object      | Auteur de la fiche (id, nom)                     |
-| reviewer        | Object/null | Dernier Validateur de la fiche                           |
+| reviewer        | Object/null | Dernier contributeur de la fiche                           |
 
 ## 4.3. Attributs géographiques
 
