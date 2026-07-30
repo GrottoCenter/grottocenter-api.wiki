@@ -26,12 +26,12 @@ La date de mise à jour figure dans les métadonnées associées a chaque jeu de
 # 3. Normes ISO applicables
 ## 3.1 ISO 19115 – Métadonnées
 Métadonnées complètes pour chaque jeu.
-Format : JSON
-Entrées de cavité : https://api.grottocenter.org/api/v1/entrances/id
-Cavité : https://api.grottocenter.org/api/v1/persons/id
-Organisation : https://api.grottocenter.org/api/v1/organizations/id
-Document : https://api.grottocenter.org/api/v1/documents/id
-Massifs : https://api.grottocenter.org/api/v1/massifs/id
+* Format : JSON
+* Entrées de cavité : https://api.grottocenter.org/api/v1/entrances/id
+* Cavité : https://api.grottocenter.org/api/v1/persons/id
+* Organisation : https://api.grottocenter.org/api/v1/organizations/id
+* Document : https://api.grottocenter.org/api/v1/documents/id
+* Massifs : https://api.grottocenter.org/api/v1/massifs/id
 
 ## 3.2 ISO 19107 – Schéma spatial
 Géométries conformes aux primitives ISO (Point, Multi Curve).
