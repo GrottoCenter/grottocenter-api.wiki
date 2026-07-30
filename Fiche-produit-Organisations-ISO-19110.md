@@ -12,10 +12,9 @@ Ce catalogue décrit le type d’objet Organisations liées au milieu souterrain
 Il inclut les attributs administratifs, géographiques, relationnels et documentaires associés à une organisation.
 
 # 3. Types d’objets géographiques (Feature Types)
-## 3.1. Feature Type : Organisation
-Définition : entité représentant un club, une association ou une organisation liée au milieu souterrain, incluant son identité, sa localisation, ses membres, les cavités qu'elle a exploré et les revues qu'elle a édité.
-
-Identifiant du type Organization/id
+* Feature Type : Organisation
+* Définition : entité représentant un club, une association ou une organisation liée au milieu souterrain, incluant son identité, sa localisation, ses membres, les cavités qu'elle a exploré et les revues qu'elle a édité.
+* Identifiant : Organization/id
 
 Caractéristiques géométriques
 * Géométrie : Point
