@@ -24,8 +24,10 @@ Géométrie : Point
 Système de coordonnées : WGS84 (EPSG:4326)
 Attributs géométriques : latitude, longitude
 
-4. Attributs du Feature Type
-4.1. Attributs d’identification
+# 4. Attributs du Feature Type
+
+## 4.1. Attributs d’identification
+
 | Nom            | Type     | Description                                  |
 |----------------|----------|----------------------------------------------|
 | id             | Integer  | Identifiant unique de l’organisation         |
@@ -34,18 +36,18 @@ Attributs géométriques : latitude, longitude
 | language       | String   | Langue principale de l’organisation          |
 | yearBirth      | Integer  | Année de création                            |
 
-4.2. Attributs administratifs
+## 4.2. Attributs administratifs
 
 | Nom             | Type        | Description                                      |
 |-----------------|-------------|--------------------------------------------------|
 | isDeleted       | Boolean     | Indique si l’organisation est supprimée          |
-| redirectTo      | Integer/null| Redirection éventuelle vers une autre fiche      |
+| redirectTo      | Integer/null| Redirection éventuelle vers une autre fiche de la même organisation     |
 | dateInscription | DateTime    | Date d’inscription dans Grottocenter             |
 | dateReviewed    | DateTime    | Date de dernière révision                        |
 | author          | Object      | Auteur de la fiche (id, nom)                     |
-| reviewer        | Object/null | Validateur de la fiche                           |
+| reviewer        | Object/null | Dernier Validateur de la fiche                           |
 
-3. Attributs géographiques
+## 4.3. Attributs géographiques
 
 | Nom         | Type   | Description                          |
 |-------------|--------|--------------------------------------|
@@ -58,40 +60,39 @@ Attributs géométriques : latitude, longitude
 | address     | String | Adresse postale                      |
 | postalCode  | String | Code postal                          |
 
-4. Attributs de contact
+## 4.4. Attributs de contact
 
 | Nom           | Type   | Description                         |
 |---------------|--------|-------------------------------------|
 | mail          | String | Adresse email                       |
 | url           | URL    | Site web                            |
-| customMessage | String | Message ou URL personnalisée        |
 
-5. Attributs multimédia
+## 4.5. Attributs multimédia
 
 | Nom              | Type          | Description                         |
 |------------------|---------------|-------------------------------------|
 | pictureFileName  | String / Null | Nom du fichier image associé        |
 
-6. Relations – Membres (Cavers)
+## 4.6. Relations – Membres (Cavers)
 
 | Nom     | Type     | Description                                      | Cardinalité |
 |---------|----------|--------------------------------------------------|-------------|
-| cavers  | Object[] | Liste des spéléologues membres ou associés       | 0..n        |
+| cavers  | Object[] | Liste des personnes membres ou associés          | 0..n        |
 
-7. Relations – Documents
+## 4.7. Relations – Documents
 
 | Nom        | Type     | Description                                   | Cardinalité |
 |------------|----------|-----------------------------------------------|-------------|
 | documents  | Object[] | Documents produits ou associés à l’organisation | 0..n        |
 
-8. Relations – Exploration
+## 4.8. Relations – Exploration
 
 | Relation            | Description                        | Cardinalité |
 |---------------------|------------------------------------|-------------|
 | exploredEntrances   | Entrées explorées                  | 0..n        |
 | exploredNetworks    | Réseaux explorés                   | 0..n        |
 
-9. Relations – Gestion
+## 4.9. Relations – Gestion
 
 | Relation         | Description        | Cardinalité |
 |------------------|--------------------|-------------|
@@ -99,7 +100,7 @@ Attributs géométriques : latitude, longitude
 | managedRegions   | Régions gérées     | 0..n        |
 | managedMassifs   | Massifs gérés      | 0..n        |
 
-10. Contraintes
+## 4.10. Contraintes
 
 | Code | Description                                                     |
 |------|-----------------------------------------------------------------|
