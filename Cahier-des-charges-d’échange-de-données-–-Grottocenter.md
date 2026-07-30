@@ -11,6 +11,7 @@ Il garantit la conformité aux normes ISO relatives à l’information géograph
 # 2.1 Jeux de données concernés
 * Cavités, 
 * Entrées de cavités,
+
 Les cavités et les entrées de cavités sont associés a des jeux de données qui sont également fournis et qui concernent
 * Organisations,
 * Massifs,
