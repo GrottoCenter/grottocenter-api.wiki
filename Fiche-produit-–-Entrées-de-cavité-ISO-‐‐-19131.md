@@ -1,25 +1,19 @@
-# Fiche produit – Entrées de cavité (ISO 19110)
-### Feature Catalogue – Grottocenter.org
-
----
-
-## 1. Identification du catalogue
+# 1. Identification du catalogue
 
 | Élément | Valeur |
 |--------|--------|
 | **Nom du catalogue** | Catalogue des Entrées de cavité |
 | **Version** | 1.0 |
 | **Date** | 2026-08-04 |
-| **Responsable** | Grottocenter.org |
+| **Responsable** | Association Wikicaves |
 | **Contact** | contact@grottocenter.org |
 | **Norme** | ISO 19110:2016 – Feature Catalogue |
 | **Format de diffusion** | JSON-LD |
 | **Base URI** | `entrances/` |
-| **Contexte JSON-LD** | `https://ontology.uis-speleo.org/grottocenter.org_context.jsonld` |
 
 ---
 
-## 2. Portée du catalogue
+# 2. Portée du catalogue
 
 Ce catalogue décrit les **entrées de cavités** (grottes, gouffres, mines, ouvrages souterrains), incluant :
 
@@ -34,7 +28,7 @@ Il s’applique à toutes les entrées référencées dans Grottocenter.
 
 ---
 
-## 3. Feature Type principal : `Entrance`
+# 3. Feature Type principal : `Entrance`
 
 | Élément | Valeur |
 |--------|--------|
@@ -46,9 +40,9 @@ Il s’applique à toutes les entrées référencées dans Grottocenter.
 
 ---
 
-## 4. Attributs du Feature Type `Entrance`
+# 4. Attributs du Feature Type `Entrance`
 
-### 4.1. Identification
+## 4.1. Identification
 
 | Nom | Type | Description | Exemple |
 |-----|------|-------------|---------|
@@ -59,7 +53,7 @@ Il s’applique à toutes les entrées référencées dans Grottocenter.
 
 ---
 
-### 4.2. Localisation
+## 4.2. Localisation
 
 | Nom | Type | Description | Exemple |
 |-----|------|-------------|---------|
@@ -76,7 +70,7 @@ Il s’applique à toutes les entrées référencées dans Grottocenter.
 
 ---
 
-### 4.3. Caractéristiques spéléologiques
+## 4.3. Caractéristiques spéléologiques
 
 | Nom | Type | Description | Exemple |
 |-----|------|-------------|---------|
