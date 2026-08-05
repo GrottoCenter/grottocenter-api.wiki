@@ -1,25 +1,19 @@
-# Fiche produit – Cavités (ISO 19110)
-### Feature Catalogue – Grottocenter.org
-
----
-
-## 1. Identification du catalogue
+# 1. Identification du catalogue
 
 | Élément | Valeur |
 |--------|--------|
 | **Nom du catalogue** | Catalogue des Cavités |
 | **Version** | 1.0 |
 | **Date** | 2026-08-04 |
-| **Responsable** | Grottocenter.org |
+| **Responsable** | Association Wikicaves |
 | **Contact** | contact@grottocenter.org |
 | **Norme** | ISO 19110:2016 – Feature Catalogue |
-| **Format de diffusion** | JSON-LD |
+| **Format de diffusion** | JSON |
 | **Base URI** | `caves/` |
-| **Contexte JSON-LD** | `https://ontology.uis-speleo.org/grottocenter.org_context.jsonld` |
 
 ---
 
-## 2. Portée du catalogue
+# 2. Portée du catalogue
 
 Ce catalogue décrit les **cavités souterraines** (grottes, gouffres, mines, ouvrages anthropiques), incluant :
 
@@ -34,7 +28,7 @@ Il s’applique à toutes les cavités référencées dans Grottocenter.
 
 ---
 
-## 3. Feature Type principal : `Cave`
+# 3. Feature Type principal : `Cave`
 
 | Élément | Valeur |
 |--------|--------|
@@ -46,7 +40,7 @@ Il s’applique à toutes les cavités référencées dans Grottocenter.
 
 ---
 
-## 4. Attributs du Feature Type `Cave`
+# 4. Attributs du Feature Type `Cave`
 
 ### 4.1. Identification
 
@@ -60,7 +54,7 @@ Il s’applique à toutes les cavités référencées dans Grottocenter.
 
 ---
 
-### 4.2. Caractéristiques spéléologiques
+## 4.2. Caractéristiques spéléologiques
 
 | Nom | Type | Description | Exemple |
 |-----|------|-------------|---------|
@@ -71,7 +65,7 @@ Il s’applique à toutes les cavités référencées dans Grottocenter.
 
 ---
 
-### 4.3. Métadonnées d’inscription
+## 4.3. Métadonnées d’inscription
 
 | Nom | Type | Description | Exemple |
 |-----|------|-------------|---------|
@@ -80,7 +74,7 @@ Il s’applique à toutes les cavités référencées dans Grottocenter.
 
 ---
 
-### 4.4. Auteur / Relecteur
+## 4.4. Auteur / Relecteur
 
 | Nom | Type | Description | Exemple |
 |-----|------|-------------|---------|
@@ -90,9 +84,9 @@ Il s’applique à toutes les cavités référencées dans Grottocenter.
 
 ---
 
-## 5. Relations
+# 5. Relations
 
-### 5.1. Relation : `hasEntrance`
+## 5.1. Relation : `hasEntrance`
 
 | Élément | Valeur |
 |--------|--------|
@@ -118,7 +112,7 @@ Il s’applique à toutes les cavités référencées dans Grottocenter.
 
 ---
 
-### 5.2. Relation : `belongsToMassif`
+## 5.2. Relation : `belongsToMassif`
 
 | Élément | Valeur |
 |--------|--------|
@@ -137,7 +131,7 @@ Il s’applique à toutes les cavités référencées dans Grottocenter.
 
 ---
 
-### 5.3. Relation : `hasDocument`
+## 5.3. Relation : `hasDocument`
 
 | Élément | Valeur |
 |--------|--------|
@@ -151,7 +145,7 @@ Il s’applique à toutes les cavités référencées dans Grottocenter.
 
 ---
 
-### 5.4. Relation : `exploredByOrganization`
+## 5.4. Relation : `exploredByOrganization`
 
 | Élément | Valeur |
 |--------|--------|
@@ -165,23 +159,23 @@ Il s’applique à toutes les cavités référencées dans Grottocenter.
 
 ---
 
-### 5.5. Relation : `hasGuideline`
+## 5.5. Relation : `hasGuideline`
 
 | Élément | Valeur |
 |--------|--------|
 | **Nom** | hasGuideline |
 | **Type** | Association |
 | **Multiplicité** | 0..n |
-| **Description** | Recommandations spécifiques. |
+| **Description** | Réglementations spécifiques au massif et aux entrées situées dans son périmètre. |
 
 **guidelines :**  
 `[]`
 
 ---
 
-## 6. Collections associées
+# 6. Collections associées
 
-### 6.1. Noms
+## 6.1. Noms
 
 | Champ | Exemple |
 |-------|---------|
@@ -195,14 +189,14 @@ Il s’applique à toutes les cavités référencées dans Grottocenter.
 
 ---
 
-### 6.2. Descriptions
+## 6.2. Descriptions
 
 `descriptions: []`  
 *(aucune description associée)*
 
 ---
 
-## 7. Contraintes
+# 7. Contraintes
 
 | Contrainte | Description |
 |------------|-------------|
@@ -216,7 +210,7 @@ Il s’applique à toutes les cavités référencées dans Grottocenter.
 
 ---
 
-## 8. Exemple JSON-LD minimal
+# 8. Exemple JSON minimal
 
 ```json
 {
