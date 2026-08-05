@@ -1,25 +1,19 @@
-# Fiche produit – Massifs (ISO 19110)
-### Feature Catalogue – Grottocenter.org
-
----
-
-## 1. Identification du catalogue
+# 1. Identification du catalogue
 
 | Élément | Valeur |
 |--------|--------|
 | **Nom du catalogue** | Catalogue des Massifs |
 | **Version** | 1.0 |
 | **Date** | 2026-08-04 |
-| **Responsable** | Grottocenter.org |
+| **Responsable** | Association Wikicaves |
 | **Contact** | contact@grottocenter.org |
 | **Norme** | ISO 19110:2016 – Feature Catalogue |
-| **Format de diffusion** | JSON-LD |
+| **Format de diffusion** | JSON |
 | **Base URI** | `massifs/` |
-| **Contexte JSON-LD** | `https://ontology.uis-speleo.org/grottocenter.org_context.jsonld` |
 
 ---
 
-## 2. Portée du catalogue
+# 2. Portée du catalogue
 
 Ce catalogue décrit les **massifs géographiques** utilisés dans Grottocenter pour structurer les données spéléologiques.  
 Un massif est une **entité géographique étendue**, pouvant contenir :
@@ -29,14 +23,14 @@ Un massif est une **entité géographique étendue**, pouvant contenir :
 - des zones karstiques,
 - des organisations gestionnaires ou exploratrices,
 - des documents, descriptions, historiques,
-- des recommandations (guidelines),
+- des règles, lois qui s'appliquent sur le massif (guidelines),
 - des polygones géographiques complexes.
 
 Ce catalogue s’applique à tous les massifs référencés dans Grottocenter.
 
 ---
 
-## 3. Feature Type principal : `Massif`
+# 3. Feature Type principal : `Massif`
 
 | Élément | Valeur |
 |--------|--------|
@@ -48,9 +42,9 @@ Ce catalogue s’applique à tous les massifs référencés dans Grottocenter.
 
 ---
 
-## 4. Attributs du Feature Type `Massif`
+# 4. Attributs du Feature Type `Massif`
 
-### 4.1. Identification
+## 4.1. Identification
 
 | Nom | Type | Description | Exemple |
 |-----|------|-------------|---------|
@@ -65,7 +59,7 @@ Ce catalogue s’applique à tous les massifs référencés dans Grottocenter.
 
 ---
 
-### 4.2. Métadonnées d’inscription
+## 4.2. Métadonnées d’inscription
 
 | Nom | Type | Description | Exemple |
 |-----|------|-------------|---------|
@@ -74,7 +68,7 @@ Ce catalogue s’applique à tous les massifs référencés dans Grottocenter.
 
 ---
 
-### 4.3. Auteur / Relecteur
+## 4.3. Auteur / Relecteur
 
 | Nom | Type | Description | Exemple |
 |-----|------|-------------|---------|
@@ -85,6 +79,4 @@ Ce catalogue s’applique à tous les massifs référencés dans Grottocenter.
 
 ---
 
-### 4.4. Géométrie
-
-| Nom | Type | Description
+## 4.4. Géométrie
