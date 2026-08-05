@@ -1,21 +1,15 @@
-# Fiche produit – Documents (ISO 19110)
-### Feature Catalogue – Grottocenter.org
-
----
-
-## 1. Identification du catalogue
+# 1. Identification du catalogue
 
 | Élément | Valeur |
 |--------|--------|
 | **Nom du catalogue** | Catalogue des Documents |
 | **Version** | 1.0 |
 | **Date** | 2026-08-04 |
-| **Responsable** | Grottocenter.org |
+| **Responsable** | Association Wikicaves |
 | **Contact** | contact@grottocenter.org |
 | **Norme** | ISO 19110:2016 – Feature Catalogue |
-| **Format de diffusion** | JSON-LD |
+| **Format de diffusion** | JSON |
 | **Base URI** | `documents/` |
-| **Contexte JSON-LD** | `https://ontology.uis-speleo.org/grottocenter.org_context.jsonld` |
 
 ---
 
@@ -35,7 +29,7 @@ Il inclut les métadonnées bibliographiques, les auteurs, les organisations, le
 
 ---
 
-## 3. Feature Type principal : `Document`
+# 3. Feature Type principal : `Document`
 
 | Élément | Valeur |
 |--------|--------|
@@ -47,9 +41,9 @@ Il inclut les métadonnées bibliographiques, les auteurs, les organisations, le
 
 ---
 
-## 4. Attributs du Feature Type `Document`
+# 4. Attributs du Feature Type `Document`
 
-### 4.1. Identification
+## 4.1. Identification
 
 | Nom | Type | Description | Exemple |
 |-----|------|-------------|---------|
@@ -64,7 +58,7 @@ Il inclut les métadonnées bibliographiques, les auteurs, les organisations, le
 
 ---
 
-### 4.2. Métadonnées bibliographiques
+## 4.2. Métadonnées bibliographiques
 
 | Nom | Type | Description | Exemple |
 |-----|------|-------------|---------|
@@ -78,7 +72,7 @@ Il inclut les métadonnées bibliographiques, les auteurs, les organisations, le
 
 ---
 
-### 4.3. Métadonnées d’inscription
+## 4.3. Métadonnées d’inscription
 
 | Nom | Type | Description | Exemple |
 |-----|------|-------------|---------|
@@ -88,7 +82,7 @@ Il inclut les métadonnées bibliographiques, les auteurs, les organisations, le
 
 ---
 
-### 4.4. Auteur / Relecteur / Validateur
+## 4.4. Auteur / Relecteur / Validateur
 
 | Nom | Type | Description | Exemple |
 |-----|------|-------------|---------|
@@ -106,9 +100,9 @@ Il inclut les métadonnées bibliographiques, les auteurs, les organisations, le
 
 ---
 
-## 5. Relations
+# 5. Relations
 
-### 5.1. Relation : `relatedToEntrance`
+## 5.1. Relation : `relatedToEntrance`
 
 | Élément | Valeur |
 |--------|--------|
@@ -134,7 +128,7 @@ Il inclut les métadonnées bibliographiques, les auteurs, les organisations, le
 
 ---
 
-### 5.2. Relation : `relatedToCave`
+## 5.2. Relation : `relatedToCave`
 
 | Élément | Valeur |
 |--------|--------|
@@ -148,7 +142,7 @@ Il inclut les métadonnées bibliographiques, les auteurs, les organisations, le
 
 ---
 
-### 5.3. Relation : `relatedToMassif`
+## 5.3. Relation : `relatedToMassif`
 
 | Élément | Valeur |
 |--------|--------|
@@ -162,7 +156,7 @@ Il inclut les métadonnées bibliographiques, les auteurs, les organisations, le
 
 ---
 
-### 5.4. Relation : `hasFiles`
+## 5.4. Relation : `hasFiles`
 
 | Élément | Valeur |
 |--------|--------|
@@ -176,11 +170,11 @@ Il inclut les métadonnées bibliographiques, les auteurs, les organisations, le
 
 ---
 
-### 5.5. Relation : `hasAuthorizationDocument`
+## 5.5. Relation : `hasAuthorizationDocument`
 
 | Élément | Valeur |
 |--------|--------|
 | **Nom** | hasAuthorizationDocument |
 | **Type** | Association |
 | **Multiplicité** | 0..1 |
-| **Description** | Document d’autor
+| **Description** | Description de l'autorisation d'archiver des fichiers sur Grottocenter
