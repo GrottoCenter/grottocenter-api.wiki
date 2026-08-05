@@ -1,11 +1,7 @@
-CAHIER DES CHARGES DE MISE A DISPOSITION DE DONNÉES
-site Grottocenter.org édité par l'association Wikicaves 
-Conformité aux normes ISO 19115 – 19107 – 19111 – 19157 – 19131
-
 # 1. Objet du document
 Ce cahier des charges définit les modalités techniques, organisationnelles et normatives pour la mise a disposition de données par le site https://grottocenter.org concernant les cavités naturelles et anthropiques
 
-Il garantit la conformité aux normes ISO relatives à l’information géographique et assure l’interopérabilité, la qualité et la pérennité des données.
+Il garantit la conformité aux normes ISO relatives à l’information géographique et assure l’interopérabilité, la qualité et la pérennité des données (Conformité aux normes ISO 19115 – 19107 – 19111 – 19157 – 19131).
 
 # 2. Périmètre des données échangées
 # 2.1 Jeux de données concernés
@@ -281,7 +277,12 @@ Structure du paquet conforme à la section 5.2.
 Les fiches produit complètes font l'objet de pages dédiées, le lien vers ces pages est indiqué ci-dessous
 
 FICHE PRODUIT – ISO 19131
-* [Organisations](https://github.com/GrottoCenter/grottocenter-api/wiki/Fiche-produit-Organisations-ISO-19110)
+* [Organisations](https://github.com/GrottoCenter/grottocenter-api/wiki/Fiche-produit-Organisations-ISO-19131)
+* [Massifs](https://github.com/GrottoCenter/grottocenter-api/wiki/Fiche-produit-Massifs-%E2%80%90-ISO-19131)
+* [Documents](https://github.com/GrottoCenter/grottocenter-api/wiki/Fiche-produit-Documents-%E2%80%90-ISO-19131)
+* [Cavités](https://github.com/GrottoCenter/grottocenter-api/wiki/Fiche-produit-Cavit%C3%A9s-%E2%80%90-ISO-19131)
+* [Entrées de cavité](https://github.com/GrottoCenter/grottocenter-api/wiki/Fiche-produit-%E2%80%93-Entr%C3%A9es-de-cavit%C3%A9-ISO-%E2%80%90%E2%80%90-19131)
+
 
 
 # 11. Responsabilités
@@ -292,9 +293,3 @@ L'association Wikicaves est responsable de
 * de la livraison des paquets
 Sur l'infrastructure du site https://grottocenter.org
 
-# 12. Annexes
-Profil de métadonnées ISO 19115
-Modèle UML
-Scripts de contrôle qualité
-Exemples de fichiers GeoPackage
-Modèle de rapport qualité ISO 19157
